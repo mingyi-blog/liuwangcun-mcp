@@ -1,0 +1,46 @@
+name: 瞰势·全自动情报→资产闭环（零成本）
+
+# 每天定点自动跑：采集情报 → 批量造资产 → 注册网眼 → 验证 → 迭代
+# 零 LLM / 零积分 / 零密钥 / GitHub Actions 免费额度
+# 部署：把 kanshi-intel 与 瞰势-情报转化资产-20261126 放同一 workflow 可访问路径，
+#       或将 satellite-eye.mjs 的输出 out/satellite-eye.json 作为 artifact 传入。
+on:
+  schedule:
+    # UTC 01:00 = 北京 09:00（在 daily-intel 08:30 之后，用当天最新情报）
+    - cron: '0 1 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  auto-loop:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: '22' }
+      - uses: actions/setup-python@v5
+        with: { python-version: '3.11' }
+
+      # 前置：确保当日情报已采集（若 daily-intel 先跑过则直接用）
+      - name: 采集卫星鹰眼情报
+        run: node satellite-eye.mjs
+        working-directory: kanshi-intel
+        continue-on-error: true
+
+      - name: 跑全自动闭环（采集→分类→批量造→注册→验证→迭代）
+        run: node auto-loop.mjs
+        working-directory: 瞰势-情报转化资产-20261126
+
+      - name: 归档产出（每天一份，可追溯）
+        run: |
+          git config user.name  "kanshi-auto[bot]"
+          git config user.email "kanshi-auto[bot]@users.noreply.github.com"
+          git add 瞰势-情报转化资产-20261126/产出/
+          if git diff --staged --quiet; then
+            echo "今日产出无变化，跳过提交"
+          else
+            git commit -m "auto-loop: daily $(date +%F) (zero-credit)"
+            git push
+          fi

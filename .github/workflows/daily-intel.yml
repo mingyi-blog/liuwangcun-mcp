@@ -1,0 +1,56 @@
+name: 瞰势·每日情报（零积分自动采集）
+
+# 完全零成本：公开仓库 GitHub Actions 免费额度（2000 分钟/月，本任务每天约 10 秒）
+# 全程纯代码，不调用任何 LLM / 不消耗 WorkBuddy 积分 / 不需要任何密钥
+on:
+  schedule:
+    # 每天 UTC 00:30 = 北京时间 08:30（GitHub Actions 用 UTC）
+    - cron: '30 0 * * *'
+  workflow_dispatch:   # 允许在网页上手动点一次立即生成
+
+permissions:
+  contents: write
+
+jobs:
+  collect:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - name: 采集当日情报（纯确定性代码 · 零 LLM · 零积分）
+        working-directory: kanshi-intel
+        run: |
+          DATE=$(date +%F)
+          mkdir -p reports out
+          node intel-core.mjs "reports/${DATE}.md"
+
+      - name: 开源需求雷达（GitHub 网页搜索 · 反推背后人的真实需求）
+        working-directory: kanshi-intel
+        continue-on-error: true   # 上游限流/超时不阻断主情报采集
+        run: |
+          pip install -q beautifulsoup4
+          python probe-opensource.py || true
+          if [ -f out/opensource-demand.json ]; then
+            DATE=$(date +%F)
+            cp out/opensource-demand.json "reports/opensource-demand-${DATE}.json"
+          fi
+
+      - name: 归档提交（每天一份，可被搜索/被 Agent 抓取）
+        run: |
+          git config user.name  "kanshi-intel[bot]"
+          git config user.email "kanshi-intel[bot]@users.noreply.github.com"
+          git add kanshi-intel/reports/
+          if git diff --staged --quiet; then
+            echo "今日无新增，跳过提交"
+          else
+            git commit -m "intel: daily $(date +%F) (zero-credit)"
+            git push
+          fi
