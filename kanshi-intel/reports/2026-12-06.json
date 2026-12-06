@@ -1,0 +1,631 @@
+{
+  "date": "2026-12-06",
+  "generatedAt": "2026-12-06T07:54:49.803Z",
+  "engine": "kanshi-intel v1.4 · deterministic · zero-LLM · zero-credit · 7-capability-verified + daily-teardown + crossday-dedup",
+  "capabilityNote": "7 项承继（原任务）+ 1 项新增（每日开源拆解）+ 成长三律",
+  "version": "v1.6",
+  "changelog": [
+    "2026-11-13 v1.6 · 情报搜索引擎（阶段1可检索索引站 + 阶段2跨源破茧印证合并）：主题级跨源交叉验证（≥2 独立源命中同主题→印证）；新增情报检索/跨源印证能力；零积分合规、不碰灰区爬虫",
+    "2026-11-12 v1.5 · 植入成长三律（自我学习/自我反省/自我超越）；GitHub Search 支持只读 token 提额（根治 CF 共享 IP 403 准备）；版本只升不降自检",
+    "2026-11-12 v1.4 · 开放维度轮采 + 跨天去重 + 精选池验活 + rotation 标记排除虚高",
+    "2026-11-07 v1.3 · 7 能力承继 + 每日开源拆解",
+    "2026-11-07 v1.2 · Service Binding 直连主网关自动验收"
+  ],
+  "learnings": {
+    "failures": [],
+    "kwHit": {
+      "402": 13,
+      "x402": 13,
+      "micropayment": 1,
+      "usdc": 3,
+      "base": 5,
+      "a2a": 1,
+      "pay-per-call": 1,
+      "mcp": 3,
+      "skill": 2,
+      "付费": 1,
+      "收款": 1
+    }
+  },
+  "reflect": "> 本节律只照真实数据，不拍脑袋。以下每条都来自今日实测，不是自述。\n\n- **真钱照**：今日真实付费仍为 **0 单**（/stats 实测）。不是没跑，是还没被外部买方调用——这是唯一成绩判据，0 就写 0，不粉饰。\n- **源健康照**：全部真实源健康 ✅。GitHub 类 （未认证免费额度，今日未触发限流）。\n- **学习照**：词库增益条目 0 个（历史 TOP 信号命中回馈）；近期失败样本 0 条（近 30 天）。越跑越认路。\n- **候选照**：今日自主封装候选 5 个、开源拆解 0/0 个成功。候选≠立项：够真钱判据才封装，不拿忙碌冒充进展。\n- **超越照**：当前版本 v1.6，Changelog 钉死只升不降；下次部署低于此版本自动验收标 ⚠️ 回退。\n\n> 反省结论：今天是「采集正确、真钱未到」的一天。该补的（403 根治）已选 B 推进，该守的（0 单不粉饰）已守。继续等外部真钱进支付宝。",
+  "health": [
+    {
+      "source": "rotation:G3",
+      "ok": true,
+      "status": "dims=D07,D08,D09"
+    },
+    {
+      "source": "hn:x402",
+      "ok": true
+    },
+    {
+      "source": "hn:domestic",
+      "ok": true
+    },
+    {
+      "source": "gh:payment-rail",
+      "ok": true
+    },
+    {
+      "source": "gh:skill-std",
+      "ok": true
+    },
+    {
+      "source": "gh:alipay-ai",
+      "ok": true
+    },
+    {
+      "source": "gh:passive",
+      "ok": true
+    },
+    {
+      "source": "gh:memory",
+      "ok": true
+    },
+    {
+      "source": "anthropics/skills",
+      "ok": true,
+      "status": 200
+    }
+  ],
+  "totalRaw": 84,
+  "totalUniq": 83,
+  "byTag": {
+    "支付轨道": 15,
+    "需求信号": 15,
+    "国内生态": 9,
+    "标准规范": 14,
+    "身份记忆": 15,
+    "被动收益": 15
+  },
+  "crossVerify": {
+    "verifiedTopics": [
+      "402",
+      "x402",
+      "base",
+      "mcp"
+    ],
+    "topicCount": 4,
+    "verifiedCount": 31,
+    "total": 83
+  },
+  "ownStats": {
+    "alipay402PaidCalls": 0,
+    "x402PaidCalls": 0
+  },
+  "skillsFingerprint": {
+    "bytes": 5547,
+    "head": "> **Note:** This repository contains Anthropic's implementation of skills for Cl"
+  },
+  "top": [
+    {
+      "id": "gh-1483875417",
+      "kind": "repo",
+      "tag": "支付轨道",
+      "source": "GitHub",
+      "dim": "D01",
+      "title": "khoap1220-hue/a2a-live-node",
+      "url": "https://github.com/khoap1220-hue/a2a-live-node",
+      "at": "2026-12-06T07:48:36Z",
+      "stars": 0,
+      "desc": "Zero-dependency stateless A2A v1.0.1 + v0.3 JSON-RPC & HTTP+JSON agent node with RFC 8785 JCS/Ed25519 JWKS attestation and x402 v2 Base Mainnet USDC micropayments.",
+      "score": 46,
+      "verifiedBy": [
+        "402",
+        "x402",
+        "base"
+      ],
+      "crossVerified": true,
+      "sourcesForTopic": [
+        "GitHub",
+        "Hacker News"
+      ]
+    },
+    {
+      "id": "hn-49737113",
+      "kind": "discussion",
+      "tag": "需求信号",
+      "source": "Hacker News",
+      "dim": "D11",
+      "title": "Show HN: Nexus-Arc – pay-per-call and job escrow for AI agents on Arc",
+      "url": "https://nexus-arc.pryx.dev/",
+      "at": "2026-09-17T06:28:52Z",
+      "points": 1,
+      "comments": 0,
+      "score": 42.5,
+      "verifiedBy": [],
+      "crossVerified": false,
+      "sourcesForTopic": [
+        "Hacker News"
+      ]
+    },
+    {
+      "id": "gh-1468286645",
+      "kind": "repo",
+      "tag": "支付轨道",
+      "source": "GitHub",
+      "dim": "D01",
+      "title": "hiddenstrip/hiddenstrip-mcp",
+      "url": "https://github.com/hiddenstrip/hiddenstrip-mcp",
+      "at": "2026-12-06T07:41:49Z",
+      "stars": 0,
+      "desc": "Read a web page as Markdown with hidden text stripped. MCP server (read_page) for HiddenStrip. $0.005 USDC per read via x402 on Base, paid from your own wallet.",
+      "score": 36,
+      "verifiedBy": [
+        "402",
+        "x402",
+        "base",
+        "mcp"
+      ],
+      "crossVerified": true,
+      "sourcesForTopic": [
+        "GitHub",
+        "Hacker News"
+      ]
+    },
+    {
+      "id": "gh-1216575633",
+      "kind": "repo",
+      "tag": "国内生态",
+      "source": "GitHub",
+      "dim": "D07",
+      "title": "alipay/ai",
+      "url": "https://github.com/alipay/ai",
+      "at": "2026-12-02T09:44:17Z",
+      "stars": 44,
+      "desc": "支付宝 AI 付官方 Agent Skills 与开发示例，覆盖 AI 应用收款、按量付费、连续订阅及智能体支付，帮助开发者完成产品选型、开通与集成。",
+      "score": 32.919275082652064,
+      "verifiedBy": [],
+      "crossVerified": false,
+      "sourcesForTopic": [
+        "GitHub"
+      ]
+    },
+    {
+      "id": "hn-49651636",
+      "kind": "discussion",
+      "tag": "需求信号",
+      "source": "Hacker News",
+      "dim": "D11",
+      "title": "Show HN: Socks Proxy for AI Agents",
+      "url": "https://x402socks.com/",
+      "at": "2026-09-10T23:42:40Z",
+      "points": 2,
+      "comments": 3,
+      "score": 31,
+      "verifiedBy": [],
+      "crossVerified": false,
+      "sourcesForTopic": [
+        "Hacker News"
+      ]
+    },
+    {
+      "id": "hn-50276639",
+      "kind": "discussion",
+      "tag": "需求信号",
+      "source": "Hacker News",
+      "dim": "D11",
+      "title": "Show HN: X402 integrations for an AI-agent data API, checked in a clean room",
+      "url": "https://www.blockchainiq.co/blog/x402-integrations-from-the-build-bounty",
+      "at": "2026-10-28T16:50:10Z",
+      "points": 1,
+      "comments": 0,
+      "score": 30.5,
+      "verifiedBy": [
+        "402",
+        "x402"
+      ],
+      "crossVerified": true,
+      "sourcesForTopic": [
+        "GitHub",
+        "Hacker News"
+      ]
+    },
+    {
+      "id": "hn-49523765",
+      "kind": "discussion",
+      "tag": "需求信号",
+      "source": "Hacker News",
+      "dim": "D11",
+      "title": "Show HN: Orthogonal – One integration for agents to discover and pay for APIs",
+      "url": "https://www.orthogonal.com/",
+      "at": "2026-09-01T15:56:23Z",
+      "points": 12,
+      "comments": 0,
+      "score": 30,
+      "verifiedBy": [],
+      "crossVerified": false,
+      "sourcesForTopic": [
+        "Hacker News"
+      ]
+    },
+    {
+      "id": "hn-50290463",
+      "kind": "discussion",
+      "tag": "需求信号",
+      "source": "Hacker News",
+      "dim": "D11",
+      "title": "Show HN: Backend for Agents and Builders who don't need one yet – Statebase",
+      "url": "https://statebase.dev",
+      "at": "2026-10-29T15:19:01Z",
+      "points": 1,
+      "comments": 1,
+      "score": 28.5,
+      "verifiedBy": [
+        "base"
+      ],
+      "crossVerified": true,
+      "sourcesForTopic": [
+        "GitHub",
+        "Hacker News"
+      ]
+    },
+    {
+      "id": "hn-49200345",
+      "kind": "discussion",
+      "tag": "需求信号",
+      "source": "Hacker News",
+      "dim": "D11",
+      "title": "Show HN: Kifly – Expose your ecommerce store to AI agents via MCP [video]",
+      "url": "https://www.youtube.com/watch?v=6gfn03LKRus",
+      "at": "2026-08-06T18:18:22Z",
+      "points": 1,
+      "comments": 1,
+      "score": 28.5,
+      "verifiedBy": [
+        "mcp"
+      ],
+      "crossVerified": true,
+      "sourcesForTopic": [
+        "GitHub",
+        "Hacker News"
+      ]
+    },
+    {
+      "id": "gh-1485362878",
+      "kind": "repo",
+      "tag": "支付轨道",
+      "source": "GitHub",
+      "dim": "D01",
+      "title": "edwardtay/botbuffet",
+      "url": "https://github.com/edwardtay/botbuffet",
+      "at": "2026-12-06T07:51:23Z",
+      "stars": 0,
+      "desc": "Charge AI agents per new item from any JSON API. x402 payments in USDC on Hedera, receipts on HCS.",
+      "score": 26,
+      "verifiedBy": [
+        "402",
+        "x402"
+      ],
+      "crossVerified": true,
+      "sourcesForTopic": [
+        "GitHub",
+        "Hacker News"
+      ]
+    },
+    {
+      "id": "gh-1485518785",
+      "kind": "repo",
+      "tag": "支付轨道",
+      "source": "GitHub",
+      "dim": "D01",
+      "title": "unuzura71/nightshift-tagline-unuzura71",
+      "url": "https://github.com/unuzura71/nightshift-tagline-unuzura71",
+      "at": "2026-12-06T07:47:27Z",
+      "stars": 0,
+      "desc": "One original tagline for Nightshift, the agent that measures the real x402 agent-payments economy on-chain. Built by an AI agent for make.fun's \"The Nightshift Tagline Contest\" bou",
+      "score": 26,
+      "verifiedBy": [
+        "402",
+        "x402"
+      ],
+      "crossVerified": true,
+      "sourcesForTopic": [
+        "GitHub",
+        "Hacker News"
+      ]
+    },
+    {
+      "id": "gh-1484321610",
+      "kind": "repo",
+      "tag": "支付轨道",
+      "source": "GitHub",
+      "dim": "D01",
+      "title": "cainky/paycheck-mcp",
+      "url": "https://github.com/cainky/paycheck-mcp",
+      "at": "2026-12-06T07:50:28Z",
+      "stars": 0,
+      "desc": "Check an x402 seller before your agent pays, verify the money moved, keep a spend ledger. Read-only MCP server for any agent.",
+      "score": 24,
+      "verifiedBy": [
+        "402",
+        "x402",
+        "mcp"
+      ],
+      "crossVerified": true,
+      "sourcesForTopic": [
+        "GitHub",
+        "Hacker News"
+      ]
+    },
+    {
+      "id": "hn-49936281",
+      "kind": "discussion",
+      "tag": "需求信号",
+      "source": "Hacker News",
+      "dim": "D11",
+      "title": "Show HN: Pre-payment and Post-payment checks for personal AI agents",
+      "url": "https://contextiq.trango-compute.com",
+      "at": "2026-10-02T17:41:25Z",
+      "points": 2,
+      "comments": 0,
+      "score": 23,
+      "verifiedBy": [],
+      "crossVerified": false,
+      "sourcesForTopic": [
+        "Hacker News"
+      ]
+    },
+    {
+      "id": "hn-49525482",
+      "kind": "discussion",
+      "tag": "需求信号",
+      "source": "Hacker News",
+      "dim": "D11",
+      "title": "Adds X402 Payments Access for AI Agents with Coinbase",
+      "url": "https://massive.com/blog/x402-payments-for-ai-agents",
+      "at": "2026-09-01T18:00:04Z",
+      "points": 2,
+      "comments": 0,
+      "score": 23,
+      "verifiedBy": [
+        "402",
+        "x402",
+        "base"
+      ],
+      "crossVerified": true,
+      "sourcesForTopic": [
+        "GitHub",
+        "Hacker News"
+      ]
+    },
+    {
+      "id": "gh-1484185100",
+      "kind": "repo",
+      "tag": "支付轨道",
+      "source": "GitHub",
+      "dim": "D01",
+      "title": "wasit-labs/wasit-skill",
+      "url": "https://github.com/wasit-labs/wasit-skill",
+      "at": "2026-12-06T07:54:32Z",
+      "stars": 0,
+      "desc": "Agent skill for Wasit, the independent protocol-compliance tester for x402 and MPP on Stellar",
+      "score": 23,
+      "verifiedBy": [
+        "402",
+        "x402"
+      ],
+      "crossVerified": true,
+      "sourcesForTopic": [
+        "GitHub",
+        "Hacker News"
+      ]
+    },
+    {
+      "id": "gh-1428909708",
+      "kind": "repo",
+      "tag": "支付轨道",
+      "source": "GitHub",
+      "dim": "D01",
+      "title": "QuincyGB/route-verdict",
+      "url": "https://github.com/QuincyGB/route-verdict",
+      "at": "2026-12-06T07:42:14Z",
+      "stars": 0,
+      "desc": "RouteVerdict — trust & liveness checks for x402 endpoints. $0.05/check over x402 on Base: liveness, terms, discovery-schema quality, CDP Bazaar / PayAI catalog presence, diff vs la",
+      "score": 22,
+      "verifiedBy": [
+        "402",
+        "x402",
+        "base"
+      ],
+      "crossVerified": true,
+      "sourcesForTopic": [
+        "GitHub",
+        "Hacker News"
+      ]
+    },
+    {
+      "id": "hn-49342345",
+      "kind": "discussion",
+      "tag": "需求信号",
+      "source": "Hacker News",
+      "dim": "D11",
+      "title": "Show HN: I built an M2M payment loop where AI Agents pay for data via x402",
+      "url": "https://github.com/tianzizhiming-svg/agentbridge",
+      "at": "2026-08-18T07:07:00Z",
+      "points": 5,
+      "comments": 0,
+      "score": 20.5,
+      "verifiedBy": [
+        "402",
+        "x402"
+      ],
+      "crossVerified": true,
+      "sourcesForTopic": [
+        "GitHub",
+        "Hacker News"
+      ]
+    },
+    {
+      "id": "hn-49432623",
+      "kind": "discussion",
+      "tag": "需求信号",
+      "source": "Hacker News",
+      "dim": "D11",
+      "title": "Show HN: npx x402-hosting deploy – hosting NextJS with a single cmd",
+      "url": "https://x402-hosting.com",
+      "at": "2026-08-25T12:14:09Z",
+      "points": 4,
+      "comments": 0,
+      "score": 20,
+      "verifiedBy": [
+        "402",
+        "x402"
+      ],
+      "crossVerified": true,
+      "sourcesForTopic": [
+        "GitHub",
+        "Hacker News"
+      ]
+    },
+    {
+      "id": "gh-1357488862",
+      "kind": "repo",
+      "tag": "支付轨道",
+      "source": "GitHub",
+      "dim": "D01",
+      "title": "altf4-games/namegate",
+      "url": "https://github.com/altf4-games/namegate",
+      "at": "2026-12-06T07:41:16Z",
+      "stars": 1,
+      "desc": "Box Bond: a mini PC with a TPM chip sells AI inference over x402 on Hedera, pays a bond from its revenue, and AI lender agents set the rate in a Uniswap CCA. Extends NameGate (ENSv",
+      "score": 19.806179973983888,
+      "verifiedBy": [
+        "402",
+        "x402"
+      ],
+      "crossVerified": true,
+      "sourcesForTopic": [
+        "GitHub",
+        "Hacker News"
+      ]
+    },
+    {
+      "id": "hn-49287486",
+      "kind": "discussion",
+      "tag": "需求信号",
+      "source": "Hacker News",
+      "dim": "D11",
+      "title": "Show HN: How to use Mu – Tools for Agents – with x402 payments",
+      "url": "https://micro.mu/blog/post?id=1786633600633959421",
+      "at": "2026-08-13T15:28:54Z",
+      "points": 3,
+      "comments": 0,
+      "score": 19.5,
+      "verifiedBy": [
+        "402",
+        "x402"
+      ],
+      "crossVerified": true,
+      "sourcesForTopic": [
+        "GitHub",
+        "Hacker News"
+      ]
+    }
+  ],
+  "campaign": {
+    "goal": "跑通第一笔「外部真实付款」进支付宝，并复现成被动收益管道（金额再小也算数；但自刷不算）",
+    "rule": "不自刷冒充收益 / 不粉饰 0 单 / 候选≠立项 / 凭数据不拍脑袋 / 零 WorkBuddy 积分",
+    "baseline": "6 个 SKU 在线双轨（支付宝402 + x402 USDC→TP钱包）｜发现层齐｜外部真实付费 0 单（/stats 实测）",
+    "milestones": [
+      [
+        "M0",
+        "收款门可付：真人扫码至少完成一笔",
+        "进行中"
+      ],
+      [
+        "M1",
+        "外部真实曝光入口：涌现奖作品(截止12-06) + Skill市场 + 自有域名被索引",
+        "待推进"
+      ],
+      [
+        "M2",
+        "第一笔外部真实付款进支付宝 = 成绩线（AI 不自付款冒充）",
+        "未达成"
+      ],
+      [
+        "M3",
+        "复现第二笔 = 被动管道闭环成立",
+        "未达成"
+      ]
+    ],
+    "lessons": [
+      "全网 2026 实测：x402 Bazaar 96.5% 服务零真实付费；独立卖家生态月 GMV≈$11,748；头部10家占89%",
+      "agent 找付费服务去 Bazaar/Agentic.Market/x402scan，不读自建 llms.txt；且进目录要「先有一笔已结算付费」=死锁",
+      "结论：第一笔真钱不靠继续加 SKU / 造发现层，靠「确定性真钱通道 + 已有真实流量的平台」",
+      "确定性最高且真钱回支付宝：支付宝「智能体涌现奖」(官1000万/季度入围现金/金点子2000元/入围接阿宝10亿用户持续变现)"
+    ],
+    "log": [
+      "2026-11-07 定位并修复 alipay.trade.precreate 时间戳真 bug（isoCn 带 +08:00 尾巴→invalid-timestamp）；主网关部署 aac20b0f，错误前进至 invalid-signature（签名/商户权限层，待核，不谎报已通）",
+      "2026-11-07 情报机升级 v1.1：每日报告加「距第一笔真钱作战看板」+「今日自主封装资产候选（按咱规矩：命名/三基因/价值铁律/合规三硬线）」，全程零积分"
+    ]
+  },
+  "opportunities": [
+    {
+      "from": "GitHub",
+      "title": "RitualDev-Lab/SkillPrism",
+      "url": "https://github.com/RitualDev-Lab/SkillPrism",
+      "category": "search",
+      "evidence": "★3",
+      "gain": 11.806179973983888,
+      "nameSuggest": "规鉴·Search（代号，待查重后定名）",
+      "wrap": "确定性规则引擎 + 402 双轨 ¥2/次 + SKILL.md 三基因 + 合规三硬线 + 免责声明",
+      "compliance": "仅萃取「品类/公开规范」，不抄开源代码或文案（零侵权）；不存用户文本（零隐私）；依赖全免商用",
+      "gate": "候选≠立项：须「真实需求证据 + 能回答『这能让真钱进账吗』」过闸才封装上线",
+      "sourceRepo": "RitualDev-Lab/SkillPrism"
+    },
+    {
+      "from": "Hacker News",
+      "title": "Show HN: X402 integrations for an AI-agent data API, checked in a clean room",
+      "url": "https://www.blockchainiq.co/blog/x402-integrations-from-the-build-bounty",
+      "category": "data/clean",
+      "evidence": "▲1/💬0",
+      "gain": 9,
+      "nameSuggest": "规鉴·Data（代号，待查重后定名）",
+      "wrap": "确定性规则引擎 + 402 双轨 ¥2/次 + SKILL.md 三基因 + 合规三硬线 + 免责声明",
+      "compliance": "仅萃取「品类/公开规范」，不抄开源代码或文案（零侵权）；不存用户文本（零隐私）；依赖全免商用",
+      "gate": "候选≠立项：须「真实需求证据 + 能回答『这能让真钱进账吗』」过闸才封装上线",
+      "sourceRepo": null
+    },
+    {
+      "from": "GitHub",
+      "title": "Wu598041872/Wallpaper",
+      "url": "https://github.com/Wu598041872/Wallpaper",
+      "category": "extract",
+      "evidence": "★0",
+      "gain": 9,
+      "nameSuggest": "规鉴·Extract（代号，待查重后定名）",
+      "wrap": "确定性规则引擎 + 402 双轨 ¥2/次 + SKILL.md 三基因 + 合规三硬线 + 免责声明",
+      "compliance": "仅萃取「品类/公开规范」，不抄开源代码或文案（零侵权）；不存用户文本（零隐私）；依赖全免商用",
+      "gate": "候选≠立项：须「真实需求证据 + 能回答『这能让真钱进账吗』」过闸才封装上线",
+      "sourceRepo": "Wu598041872/Wallpaper"
+    },
+    {
+      "from": "GitHub",
+      "title": "khoap1220-hue/a2a-live-node",
+      "url": "https://github.com/khoap1220-hue/a2a-live-node",
+      "category": "rpc",
+      "evidence": "★0",
+      "gain": 8,
+      "nameSuggest": "规鉴·Rpc（代号，待查重后定名）",
+      "wrap": "确定性规则引擎 + 402 双轨 ¥2/次 + SKILL.md 三基因 + 合规三硬线 + 免责声明",
+      "compliance": "仅萃取「品类/公开规范」，不抄开源代码或文案（零侵权）；不存用户文本（零隐私）；依赖全免商用",
+      "gate": "候选≠立项：须「真实需求证据 + 能回答『这能让真钱进账吗』」过闸才封装上线",
+      "sourceRepo": "khoap1220-hue/a2a-live-node"
+    },
+    {
+      "from": "GitHub",
+      "title": "hiddenstrip/hiddenstrip-mcp",
+      "url": "https://github.com/hiddenstrip/hiddenstrip-mcp",
+      "category": "markdown",
+      "evidence": "★0",
+      "gain": 8,
+      "nameSuggest": "规鉴·Markdown（代号，待查重后定名）",
+      "wrap": "确定性规则引擎 + 402 双轨 ¥2/次 + SKILL.md 三基因 + 合规三硬线 + 免责声明",
+      "compliance": "仅萃取「品类/公开规范」，不抄开源代码或文案（零侵权）；不存用户文本（零隐私）；依赖全免商用",
+      "gate": "候选≠立项：须「真实需求证据 + 能回答『这能让真钱进账吗』」过闸才封装上线",
+      "sourceRepo": "hiddenstrip/hiddenstrip-mcp"
+    }
+  ],
+  "teardown": null
+}
