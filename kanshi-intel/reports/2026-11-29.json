@@ -1,0 +1,601 @@
+{
+  "date": "2026-11-29",
+  "generatedAt": "2026-11-29T07:46:24.030Z",
+  "engine": "kanshi-intel v1.4 · deterministic · zero-LLM · zero-credit · 7-capability-verified + daily-teardown + crossday-dedup",
+  "capabilityNote": "7 项承继（原任务）+ 1 项新增（每日开源拆解）+ 成长三律",
+  "version": "v1.6",
+  "changelog": [
+    "2026-11-13 v1.6 · 情报搜索引擎（阶段1可检索索引站 + 阶段2跨源破茧印证合并）：主题级跨源交叉验证（≥2 独立源命中同主题→印证）；新增情报检索/跨源印证能力；零积分合规、不碰灰区爬虫",
+    "2026-11-12 v1.5 · 植入成长三律（自我学习/自我反省/自我超越）；GitHub Search 支持只读 token 提额（根治 CF 共享 IP 403 准备）；版本只升不降自检",
+    "2026-11-12 v1.4 · 开放维度轮采 + 跨天去重 + 精选池验活 + rotation 标记排除虚高",
+    "2026-11-07 v1.3 · 7 能力承继 + 每日开源拆解",
+    "2026-11-07 v1.2 · Service Binding 直连主网关自动验收"
+  ],
+  "learnings": {
+    "failures": [],
+    "kwHit": {
+      "402": 9,
+      "x402": 9,
+      "pay-per-call": 3,
+      "micropayment": 2,
+      "usdc": 1,
+      "base": 6,
+      "mcp": 5,
+      "agent commerce": 1,
+      "skill": 2
+    }
+  },
+  "reflect": "> 本节律只照真实数据，不拍脑袋。以下每条都来自今日实测，不是自述。\n\n- **真钱照**：今日真实付费仍为 **0 单**（/stats 实测）。不是没跑，是还没被外部买方调用——这是唯一成绩判据，0 就写 0，不粉饰。\n- **源健康照**：全部真实源健康 ✅。GitHub 类 （未认证免费额度，今日未触发限流）。\n- **学习照**：词库增益条目 0 个（历史 TOP 信号命中回馈）；近期失败样本 0 条（近 30 天）。越跑越认路。\n- **候选照**：今日自主封装候选 3 个、开源拆解 0/0 个成功。候选≠立项：够真钱判据才封装，不拿忙碌冒充进展。\n- **超越照**：当前版本 v1.6，Changelog 钉死只升不降；下次部署低于此版本自动验收标 ⚠️ 回退。\n\n> 反省结论：今天是「采集正确、真钱未到」的一天。该补的（403 根治）已选 B 推进，该守的（0 单不粉饰）已守。继续等外部真钱进支付宝。",
+  "health": [
+    {
+      "source": "rotation:G2",
+      "ok": true,
+      "status": "dims=D05,D06,D10"
+    },
+    {
+      "source": "hn:x402",
+      "ok": true
+    },
+    {
+      "source": "hn:cn-compliance",
+      "ok": true
+    },
+    {
+      "source": "gh:payment-rail",
+      "ok": true
+    },
+    {
+      "source": "gh:skill-std",
+      "ok": true
+    },
+    {
+      "source": "gh:cn-contract",
+      "ok": true
+    },
+    {
+      "source": "gh:cn-text",
+      "ok": true
+    },
+    {
+      "source": "gh:license",
+      "ok": true
+    },
+    {
+      "source": "anthropics/skills",
+      "ok": true,
+      "status": 200
+    }
+  ],
+  "totalRaw": 54,
+  "totalUniq": 54,
+  "byTag": {
+    "支付轨道": 15,
+    "需求信号": 15,
+    "标准规范": 15,
+    "许可合规": 5,
+    "中文合规": 4
+  },
+  "crossVerify": {
+    "verifiedTopics": [
+      "402",
+      "x402",
+      "pay-per-call",
+      "base",
+      "mcp"
+    ],
+    "topicCount": 5,
+    "verifiedCount": 25,
+    "total": 54
+  },
+  "ownStats": {
+    "alipay402PaidCalls": 0,
+    "x402PaidCalls": 0
+  },
+  "skillsFingerprint": {
+    "bytes": 5547,
+    "head": "> **Note:** This repository contains Anthropic's implementation of skills for Cl"
+  },
+  "top": [
+    {
+      "id": "gh-1339863088",
+      "kind": "repo",
+      "tag": "支付轨道",
+      "source": "GitHub",
+      "dim": "D01",
+      "title": "hristovdimitri2-hub/kristo-intelligence-6",
+      "url": "https://github.com/hristovdimitri2-hub/kristo-intelligence-6",
+      "at": "2026-11-29T07:04:18Z",
+      "stars": 2,
+      "desc": "Pay-per-call DeFi intelligence API on Base: trading signals, whale flow, arbitrage radar, on-chain seller audits - x402 micropayments in USDC at $0.005-$0.05 per call, no API keys,",
+      "score": 58.862727528317976,
+      "verifiedBy": [
+        "402",
+        "x402",
+        "pay-per-call",
+        "base"
+      ],
+      "crossVerified": true,
+      "sourcesForTopic": [
+        "GitHub",
+        "Hacker News"
+      ]
+    },
+    {
+      "id": "hn-49737113",
+      "kind": "discussion",
+      "tag": "需求信号",
+      "source": "Hacker News",
+      "dim": "D11",
+      "title": "Show HN: Nexus-Arc – pay-per-call and job escrow for AI agents on Arc",
+      "url": "https://nexus-arc.pryx.dev/",
+      "at": "2026-09-17T06:28:52Z",
+      "points": 1,
+      "comments": 0,
+      "score": 42.5,
+      "verifiedBy": [
+        "pay-per-call"
+      ],
+      "crossVerified": true,
+      "sourcesForTopic": [
+        "GitHub",
+        "Hacker News"
+      ]
+    },
+    {
+      "id": "gh-1306078549",
+      "kind": "repo",
+      "tag": "支付轨道",
+      "source": "GitHub",
+      "dim": "D01",
+      "title": "holistis/bug-bounty-intelligence-mcp",
+      "url": "https://github.com/holistis/bug-bounty-intelligence-mcp",
+      "at": "2026-11-29T07:05:40Z",
+      "stars": 11,
+      "desc": "MCP server that scans Solidity repos through a 7-gate verification framework (Al-Mizaan) to cut LLM false positives, benchmarked against Slither; free pattern-search from 1,032 rec",
+      "score": 42.47508747628575,
+      "verifiedBy": [
+        "mcp"
+      ],
+      "crossVerified": true,
+      "sourcesForTopic": [
+        "GitHub",
+        "Hacker News"
+      ]
+    },
+    {
+      "id": "gh-1176569250",
+      "kind": "repo",
+      "tag": "支付轨道",
+      "source": "GitHub",
+      "dim": "D01",
+      "title": "whiteknightonhorse/APIbase",
+      "url": "https://github.com/whiteknightonhorse/APIbase",
+      "at": "2026-11-29T07:30:37Z",
+      "stars": 10,
+      "desc": "One MCP + REST endpoint to APIbase's live tool catalog (counts: https://apibase.pro/llms.txt), plus Integrator: an MCP storefront for any shop, paid by AI agents straight to the me",
+      "score": 42.24835611094935,
+      "verifiedBy": [
+        "base",
+        "mcp"
+      ],
+      "crossVerified": true,
+      "sourcesForTopic": [
+        "GitHub",
+        "Hacker News"
+      ]
+    },
+    {
+      "id": "gh-1331626689",
+      "kind": "repo",
+      "tag": "支付轨道",
+      "source": "GitHub",
+      "dim": "D01",
+      "title": "mcpg-dev/mcpg-plugin-payment-x402",
+      "url": "https://github.com/mcpg-dev/mcpg-plugin-payment-x402",
+      "at": "2026-11-29T07:35:39Z",
+      "stars": 0,
+      "desc": "x402 (Coinbase) crypto micropayment plugin for MCPG gateway",
+      "score": 38,
+      "verifiedBy": [
+        "402",
+        "x402",
+        "base",
+        "mcp"
+      ],
+      "crossVerified": true,
+      "sourcesForTopic": [
+        "GitHub",
+        "Hacker News"
+      ]
+    },
+    {
+      "id": "gh-1443494663",
+      "kind": "repo",
+      "tag": "支付轨道",
+      "source": "GitHub",
+      "dim": "D01",
+      "title": "EzeAlfaro/legible-check-mcp",
+      "url": "https://github.com/EzeAlfaro/legible-check-mcp",
+      "at": "2026-11-29T07:17:41Z",
+      "stars": 0,
+      "desc": "Pay-per-call on-chain data tools for AI agents over x402 and MCP",
+      "score": 34,
+      "verifiedBy": [
+        "402",
+        "x402",
+        "pay-per-call",
+        "mcp"
+      ],
+      "crossVerified": true,
+      "sourcesForTopic": [
+        "GitHub",
+        "Hacker News"
+      ]
+    },
+    {
+      "id": "hn-49651636",
+      "kind": "discussion",
+      "tag": "需求信号",
+      "source": "Hacker News",
+      "dim": "D11",
+      "title": "Show HN: Socks Proxy for AI Agents",
+      "url": "https://x402socks.com/",
+      "at": "2026-09-10T23:42:40Z",
+      "points": 2,
+      "comments": 3,
+      "score": 31,
+      "verifiedBy": [],
+      "crossVerified": false,
+      "sourcesForTopic": [
+        "Hacker News"
+      ]
+    },
+    {
+      "id": "hn-50276639",
+      "kind": "discussion",
+      "tag": "需求信号",
+      "source": "Hacker News",
+      "dim": "D11",
+      "title": "Show HN: X402 integrations for an AI-agent data API, checked in a clean room",
+      "url": "https://www.blockchainiq.co/blog/x402-integrations-from-the-build-bounty",
+      "at": "2026-10-28T16:50:10Z",
+      "points": 1,
+      "comments": 0,
+      "score": 30.5,
+      "verifiedBy": [
+        "402",
+        "x402"
+      ],
+      "crossVerified": true,
+      "sourcesForTopic": [
+        "GitHub",
+        "Hacker News"
+      ]
+    },
+    {
+      "id": "hn-49523765",
+      "kind": "discussion",
+      "tag": "需求信号",
+      "source": "Hacker News",
+      "dim": "D11",
+      "title": "Show HN: Orthogonal – One integration for agents to discover and pay for APIs",
+      "url": "https://www.orthogonal.com/",
+      "at": "2026-09-01T15:56:23Z",
+      "points": 12,
+      "comments": 0,
+      "score": 30,
+      "verifiedBy": [],
+      "crossVerified": false,
+      "sourcesForTopic": [
+        "Hacker News"
+      ]
+    },
+    {
+      "id": "gh-1450037667",
+      "kind": "repo",
+      "tag": "支付轨道",
+      "source": "GitHub",
+      "dim": "D01",
+      "title": "grahamaine/cord-dapp",
+      "url": "https://github.com/grahamaine/cord-dapp",
+      "at": "2026-11-29T07:06:19Z",
+      "stars": 0,
+      "desc": "Cord: trust-gated agent commerce on Concordium. Verified agents trade over x402 with sponsored fees and an auditable receipt trail.",
+      "score": 30,
+      "verifiedBy": [
+        "402",
+        "x402"
+      ],
+      "crossVerified": true,
+      "sourcesForTopic": [
+        "GitHub",
+        "Hacker News"
+      ]
+    },
+    {
+      "id": "hn-50290463",
+      "kind": "discussion",
+      "tag": "需求信号",
+      "source": "Hacker News",
+      "dim": "D11",
+      "title": "Show HN: Backend for Agents and Builders who don't need one yet – Statebase",
+      "url": "https://statebase.dev",
+      "at": "2026-10-29T15:19:01Z",
+      "points": 1,
+      "comments": 1,
+      "score": 28.5,
+      "verifiedBy": [
+        "base"
+      ],
+      "crossVerified": true,
+      "sourcesForTopic": [
+        "GitHub",
+        "Hacker News"
+      ]
+    },
+    {
+      "id": "hn-49200345",
+      "kind": "discussion",
+      "tag": "需求信号",
+      "source": "Hacker News",
+      "dim": "D11",
+      "title": "Show HN: Kifly – Expose your ecommerce store to AI agents via MCP [video]",
+      "url": "https://www.youtube.com/watch?v=6gfn03LKRus",
+      "at": "2026-08-06T18:18:22Z",
+      "points": 1,
+      "comments": 1,
+      "score": 28.5,
+      "verifiedBy": [
+        "mcp"
+      ],
+      "crossVerified": true,
+      "sourcesForTopic": [
+        "GitHub",
+        "Hacker News"
+      ]
+    },
+    {
+      "id": "gh-1174224707",
+      "kind": "repo",
+      "tag": "标准规范",
+      "source": "GitHub",
+      "dim": "D03",
+      "title": "conorbronsdon/avoid-ai-writing",
+      "url": "https://github.com/conorbronsdon/avoid-ai-writing",
+      "at": "2026-11-29T07:44:09Z",
+      "stars": 6409,
+      "desc": "Skill that audits and rewrites content to remove AI writing patterns. Use it with your favorite agents including Claude Code, OpenClaw, Codex, and Hermes.",
+      "score": 25,
+      "verifiedBy": [],
+      "crossVerified": false,
+      "sourcesForTopic": [
+        "GitHub"
+      ]
+    },
+    {
+      "id": "hn-49936281",
+      "kind": "discussion",
+      "tag": "需求信号",
+      "source": "Hacker News",
+      "dim": "D11",
+      "title": "Show HN: Pre-payment and Post-payment checks for personal AI agents",
+      "url": "https://contextiq.trango-compute.com",
+      "at": "2026-10-02T17:41:25Z",
+      "points": 2,
+      "comments": 0,
+      "score": 23,
+      "verifiedBy": [],
+      "crossVerified": false,
+      "sourcesForTopic": [
+        "Hacker News"
+      ]
+    },
+    {
+      "id": "hn-49525482",
+      "kind": "discussion",
+      "tag": "需求信号",
+      "source": "Hacker News",
+      "dim": "D11",
+      "title": "Adds X402 Payments Access for AI Agents with Coinbase",
+      "url": "https://massive.com/blog/x402-payments-for-ai-agents",
+      "at": "2026-09-01T18:00:04Z",
+      "points": 2,
+      "comments": 0,
+      "score": 23,
+      "verifiedBy": [
+        "402",
+        "x402",
+        "base"
+      ],
+      "crossVerified": true,
+      "sourcesForTopic": [
+        "GitHub",
+        "Hacker News"
+      ]
+    },
+    {
+      "id": "gh-1336687701",
+      "kind": "repo",
+      "tag": "许可合规",
+      "source": "GitHub",
+      "dim": "D10",
+      "title": "Songzhi-lab/chinese-font-selector",
+      "url": "https://github.com/Songzhi-lab/chinese-font-selector",
+      "at": "2026-08-18T14:40:34Z",
+      "stars": 84,
+      "desc": "全网首个中文字体专业知识包：可商用中文字体库（授权三级分类）、场景×气质选字矩阵、中英混排与排版规则。让 AI 选中文设计字体不再甩给你一堆 Inter / Chinese font selection agent skill: license-safe free commercial CJK fonts, scene-based selection mat",
+      "score": 20.576513554285757,
+      "verifiedBy": [
+        "base"
+      ],
+      "crossVerified": true,
+      "sourcesForTopic": [
+        "GitHub",
+        "Hacker News"
+      ]
+    },
+    {
+      "id": "hn-49342345",
+      "kind": "discussion",
+      "tag": "需求信号",
+      "source": "Hacker News",
+      "dim": "D11",
+      "title": "Show HN: I built an M2M payment loop where AI Agents pay for data via x402",
+      "url": "https://github.com/tianzizhiming-svg/agentbridge",
+      "at": "2026-08-18T07:07:00Z",
+      "points": 5,
+      "comments": 0,
+      "score": 20.5,
+      "verifiedBy": [
+        "402",
+        "x402"
+      ],
+      "crossVerified": true,
+      "sourcesForTopic": [
+        "GitHub",
+        "Hacker News"
+      ]
+    },
+    {
+      "id": "hn-49432623",
+      "kind": "discussion",
+      "tag": "需求信号",
+      "source": "Hacker News",
+      "dim": "D11",
+      "title": "Show HN: npx x402-hosting deploy – hosting NextJS with a single cmd",
+      "url": "https://x402-hosting.com",
+      "at": "2026-08-25T12:14:09Z",
+      "points": 4,
+      "comments": 0,
+      "score": 20,
+      "verifiedBy": [
+        "402",
+        "x402"
+      ],
+      "crossVerified": true,
+      "sourcesForTopic": [
+        "GitHub",
+        "Hacker News"
+      ]
+    },
+    {
+      "id": "hn-49287486",
+      "kind": "discussion",
+      "tag": "需求信号",
+      "source": "Hacker News",
+      "dim": "D11",
+      "title": "Show HN: How to use Mu – Tools for Agents – with x402 payments",
+      "url": "https://micro.mu/blog/post?id=1786633600633959421",
+      "at": "2026-08-13T15:28:54Z",
+      "points": 3,
+      "comments": 0,
+      "score": 19.5,
+      "verifiedBy": [
+        "402",
+        "x402"
+      ],
+      "crossVerified": true,
+      "sourcesForTopic": [
+        "GitHub",
+        "Hacker News"
+      ]
+    },
+    {
+      "id": "gh-1004340390",
+      "kind": "repo",
+      "tag": "标准规范",
+      "source": "GitHub",
+      "dim": "D03",
+      "title": "dyoshikawa/rulesync",
+      "url": "https://github.com/dyoshikawa/rulesync",
+      "at": "2026-11-29T07:46:12Z",
+      "stars": 1662,
+      "desc": "A Utility CLI for AI Coding Agents",
+      "score": 19.325353495317117,
+      "verifiedBy": [],
+      "crossVerified": false,
+      "sourcesForTopic": [
+        "GitHub"
+      ]
+    }
+  ],
+  "campaign": {
+    "goal": "跑通第一笔「外部真实付款」进支付宝，并复现成被动收益管道（金额再小也算数；但自刷不算）",
+    "rule": "不自刷冒充收益 / 不粉饰 0 单 / 候选≠立项 / 凭数据不拍脑袋 / 零 WorkBuddy 积分",
+    "baseline": "6 个 SKU 在线双轨（支付宝402 + x402 USDC→TP钱包）｜发现层齐｜外部真实付费 0 单（/stats 实测）",
+    "milestones": [
+      [
+        "M0",
+        "收款门可付：真人扫码至少完成一笔",
+        "进行中"
+      ],
+      [
+        "M1",
+        "外部真实曝光入口：涌现奖作品(截止12-06) + Skill市场 + 自有域名被索引",
+        "待推进"
+      ],
+      [
+        "M2",
+        "第一笔外部真实付款进支付宝 = 成绩线（AI 不自付款冒充）",
+        "未达成"
+      ],
+      [
+        "M3",
+        "复现第二笔 = 被动管道闭环成立",
+        "未达成"
+      ]
+    ],
+    "lessons": [
+      "全网 2026 实测：x402 Bazaar 96.5% 服务零真实付费；独立卖家生态月 GMV≈$11,748；头部10家占89%",
+      "agent 找付费服务去 Bazaar/Agentic.Market/x402scan，不读自建 llms.txt；且进目录要「先有一笔已结算付费」=死锁",
+      "结论：第一笔真钱不靠继续加 SKU / 造发现层，靠「确定性真钱通道 + 已有真实流量的平台」",
+      "确定性最高且真钱回支付宝：支付宝「智能体涌现奖」(官1000万/季度入围现金/金点子2000元/入围接阿宝10亿用户持续变现)"
+    ],
+    "log": [
+      "2026-11-07 定位并修复 alipay.trade.precreate 时间戳真 bug（isoCn 带 +08:00 尾巴→invalid-timestamp）；主网关部署 aac20b0f，错误前进至 invalid-signature（签名/商户权限层，待核，不谎报已通）",
+      "2026-11-07 情报机升级 v1.1：每日报告加「距第一笔真钱作战看板」+「今日自主封装资产候选（按咱规矩：命名/三基因/价值铁律/合规三硬线）」，全程零积分"
+    ]
+  },
+  "opportunities": [
+    {
+      "from": "GitHub",
+      "title": "holistis/bug-bounty-intelligence-mcp",
+      "url": "https://github.com/holistis/bug-bounty-intelligence-mcp",
+      "category": "search",
+      "evidence": "★11",
+      "gain": 13.237543738142875,
+      "nameSuggest": "规鉴·Search（代号，待查重后定名）",
+      "wrap": "确定性规则引擎 + 402 双轨 ¥2/次 + SKILL.md 三基因 + 合规三硬线 + 免责声明",
+      "compliance": "仅萃取「品类/公开规范」，不抄开源代码或文案（零侵权）；不存用户文本（零隐私）；依赖全免商用",
+      "gate": "候选≠立项：须「真实需求证据 + 能回答『这能让真钱进账吗』」过闸才封装上线",
+      "sourceRepo": "holistis/bug-bounty-intelligence-mcp"
+    },
+    {
+      "from": "GitHub",
+      "title": "EzeAlfaro/legible-check-mcp",
+      "url": "https://github.com/EzeAlfaro/legible-check-mcp",
+      "category": "data/chain",
+      "evidence": "★0",
+      "gain": 11,
+      "nameSuggest": "规鉴·Data（代号，待查重后定名）",
+      "wrap": "确定性规则引擎 + 402 双轨 ¥2/次 + SKILL.md 三基因 + 合规三硬线 + 免责声明",
+      "compliance": "仅萃取「品类/公开规范」，不抄开源代码或文案（零侵权）；不存用户文本（零隐私）；依赖全免商用",
+      "gate": "候选≠立项：须「真实需求证据 + 能回答『这能让真钱进账吗』」过闸才封装上线",
+      "sourceRepo": "EzeAlfaro/legible-check-mcp"
+    },
+    {
+      "from": "GitHub",
+      "title": "hristovdimitri2-hub/kristo-intelligence-6",
+      "url": "https://github.com/hristovdimitri2-hub/kristo-intelligence-6",
+      "category": "chain",
+      "evidence": "★2",
+      "gain": 7.431363764158988,
+      "nameSuggest": "规鉴·Chain（代号，待查重后定名）",
+      "wrap": "确定性规则引擎 + 402 双轨 ¥2/次 + SKILL.md 三基因 + 合规三硬线 + 免责声明",
+      "compliance": "仅萃取「品类/公开规范」，不抄开源代码或文案（零侵权）；不存用户文本（零隐私）；依赖全免商用",
+      "gate": "候选≠立项：须「真实需求证据 + 能回答『这能让真钱进账吗』」过闸才封装上线",
+      "sourceRepo": "hristovdimitri2-hub/kristo-intelligence-6"
+    }
+  ],
+  "teardown": null
+}

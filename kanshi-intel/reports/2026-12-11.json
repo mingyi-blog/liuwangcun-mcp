@@ -1,0 +1,657 @@
+{
+  "date": "2026-12-11",
+  "generatedAt": "2026-12-11T15:29:47.211Z",
+  "engine": "kanshi-intel v1.4 · deterministic · zero-LLM · zero-credit · 7-capability-verified + daily-teardown + crossday-dedup",
+  "capabilityNote": "7 项承继（原任务）+ 1 项新增（每日开源拆解）+ 成长三律",
+  "version": "v1.6",
+  "changelog": [
+    "2026-11-13 v1.6 · 情报搜索引擎（阶段1可检索索引站 + 阶段2跨源破茧印证合并）：主题级跨源交叉验证（≥2 独立源命中同主题→印证）；新增情报检索/跨源印证能力；零积分合规、不碰灰区爬虫",
+    "2026-11-12 v1.5 · 植入成长三律（自我学习/自我反省/自我超越）；GitHub Search 支持只读 token 提额（根治 CF 共享 IP 403 准备）；版本只升不降自检",
+    "2026-11-12 v1.4 · 开放维度轮采 + 跨天去重 + 精选池验活 + rotation 标记排除虚高",
+    "2026-11-07 v1.3 · 7 能力承继 + 每日开源拆解",
+    "2026-11-07 v1.2 · Service Binding 直连主网关自动验收"
+  ],
+  "learnings": {
+    "failures": [],
+    "kwHit": {
+      "402": 15,
+      "x402": 15,
+      "usdc": 9,
+      "base": 7,
+      "mcp": 6,
+      "facilitator": 7,
+      "micropayment": 1,
+      "pay-per-call": 2
+    }
+  },
+  "reflect": "> 本节律只照真实数据，不拍脑袋。以下每条都来自今日实测，不是自述。\n\n- **真钱照**：今日真实付费仍为 **0 单**（/stats 实测）。不是没跑，是还没被外部买方调用——这是唯一成绩判据，0 就写 0，不粉饰。\n- **源健康照**：全部真实源健康 ✅。GitHub 类 （未认证免费额度，今日未触发限流）。\n- **学习照**：词库增益条目 0 个（历史 TOP 信号命中回馈）；近期失败样本 0 条（近 30 天）。越跑越认路。\n- **候选照**：今日自主封装候选 5 个、开源拆解 0/0 个成功。候选≠立项：够真钱判据才封装，不拿忙碌冒充进展。\n- **超越照**：当前版本 v1.6，Changelog 钉死只升不降；下次部署低于此版本自动验收标 ⚠️ 回退。\n\n> 反省结论：今天是「采集正确、真钱未到」的一天。该补的（403 根治）已选 B 推进，该守的（0 单不粉饰）已守。继续等外部真钱进支付宝。",
+  "health": [
+    {
+      "source": "rotation:G4",
+      "ok": true,
+      "status": "dims=D12,D02,D05,D13"
+    },
+    {
+      "source": "hn:x402",
+      "ok": true
+    },
+    {
+      "source": "hn:frontier",
+      "ok": true
+    },
+    {
+      "source": "gh:payment-rail",
+      "ok": true
+    },
+    {
+      "source": "gh:skill-std",
+      "ok": true
+    },
+    {
+      "source": "gh:mcp-paywall",
+      "ok": true
+    },
+    {
+      "source": "gh:facilitator",
+      "ok": true
+    },
+    {
+      "source": "gh:newproto",
+      "ok": true
+    },
+    {
+      "source": "gh:escrow",
+      "ok": true
+    },
+    {
+      "source": "anthropics/skills",
+      "ok": true,
+      "status": 200
+    }
+  ],
+  "totalRaw": 100,
+  "totalUniq": 97,
+  "byTag": {
+    "前沿补漏": 30,
+    "需求信号": 15,
+    "前沿反脆弱": 12,
+    "支付轨道": 15,
+    "新协议发现": 5,
+    "标准规范": 15,
+    "任务担保": 5
+  },
+  "crossVerify": {
+    "verifiedTopics": [
+      "402",
+      "x402",
+      "mcp",
+      "usdc",
+      "base",
+      "pay-per-call"
+    ],
+    "topicCount": 6,
+    "verifiedCount": 58,
+    "total": 97
+  },
+  "ownStats": {
+    "alipay402PaidCalls": 0,
+    "x402PaidCalls": 0
+  },
+  "skillsFingerprint": {
+    "bytes": 5547,
+    "head": "> **Note:** This repository contains Anthropic's implementation of skills for Cl"
+  },
+  "top": [
+    {
+      "id": "gh-1161713950",
+      "kind": "repo",
+      "tag": "前沿补漏",
+      "source": "GitHub",
+      "dim": "D12",
+      "title": "nirholas/modelcontextprotocol.name",
+      "url": "https://github.com/nirholas/modelcontextprotocol.name",
+      "at": "2026-12-10T22:45:30Z",
+      "stars": 21,
+      "desc": "x402 payment facilitator source (TypeScript, EIP-3009 USDC settlement on Base) and the Sperax facilitator listing for the modelcontextprotocol.name domain, so MCP servers can charg",
+      "score": 52.05453608493323,
+      "verifiedBy": [
+        "402",
+        "x402",
+        "mcp",
+        "usdc",
+        "base"
+      ],
+      "crossVerified": true,
+      "sourcesForTopic": [
+        "GitHub",
+        "Hacker News"
+      ]
+    },
+    {
+      "id": "gh-1346745095",
+      "kind": "repo",
+      "tag": "前沿补漏",
+      "source": "GitHub",
+      "dim": "D02",
+      "title": "jegamboafuentes/x402dispatcher",
+      "url": "https://github.com/jegamboafuentes/x402dispatcher",
+      "at": "2026-09-20T02:13:24Z",
+      "stars": 0,
+      "desc": "x402dispatcher is a Bazaar aggregator for AI agents. It discovers paywalled APIs from the Coinbase x402 catalog, wraps them as MCP tools, settles USDC micropayments on Base, and ke",
+      "score": 46,
+      "verifiedBy": [
+        "402",
+        "x402",
+        "mcp",
+        "usdc",
+        "base"
+      ],
+      "crossVerified": true,
+      "sourcesForTopic": [
+        "GitHub",
+        "Hacker News"
+      ]
+    },
+    {
+      "id": "gh-1234836980",
+      "kind": "repo",
+      "tag": "前沿补漏",
+      "source": "GitHub",
+      "dim": "D12",
+      "title": "nirholas/x402-facilitator",
+      "url": "https://github.com/nirholas/x402-facilitator",
+      "at": "2026-12-10T22:53:34Z",
+      "stars": 9,
+      "desc": "x402 facilitator: self-hosted TypeScript service (Hono) that verifies signed x402 payments and settles USDC on Base, Arbitrum and Ethereum with its own gas wallet. EIP-3009, payer ",
+      "score": 44,
+      "verifiedBy": [
+        "402",
+        "x402",
+        "usdc",
+        "base"
+      ],
+      "crossVerified": true,
+      "sourcesForTopic": [
+        "GitHub",
+        "Hacker News"
+      ]
+    },
+    {
+      "id": "hn-49737113",
+      "kind": "discussion",
+      "tag": "需求信号",
+      "source": "Hacker News",
+      "dim": "D11",
+      "title": "Show HN: Nexus-Arc – pay-per-call and job escrow for AI agents on Arc",
+      "url": "https://nexus-arc.pryx.dev/",
+      "at": "2026-09-17T06:28:52Z",
+      "points": 1,
+      "comments": 0,
+      "score": 42.5,
+      "verifiedBy": [
+        "pay-per-call"
+      ],
+      "crossVerified": true,
+      "sourcesForTopic": [
+        "Hacker News",
+        "GitHub"
+      ]
+    },
+    {
+      "id": "gh-1409584225",
+      "kind": "repo",
+      "tag": "前沿补漏",
+      "source": "GitHub",
+      "dim": "D12",
+      "title": "ShinjukuStaition/shinjuku-shield",
+      "url": "https://github.com/ShinjukuStaition/shinjuku-shield",
+      "at": "2026-12-11T13:55:34Z",
+      "stars": 11,
+      "desc": "Shinjuku Shield: the private x402 facilitator, inside your agent. Shield, pay, and unshield USDC on Solana. Self-custody, Tor built in.",
+      "score": 40.47508747628575,
+      "verifiedBy": [
+        "402",
+        "x402",
+        "usdc"
+      ],
+      "crossVerified": true,
+      "sourcesForTopic": [
+        "GitHub",
+        "Hacker News"
+      ]
+    },
+    {
+      "id": "gh-1387446974",
+      "kind": "repo",
+      "tag": "前沿补漏",
+      "source": "GitHub",
+      "dim": "D12",
+      "title": "Fizzl13/x402-examples",
+      "url": "https://github.com/Fizzl13/x402-examples",
+      "at": "2026-12-10T22:25:42Z",
+      "stars": 0,
+      "desc": "Open examples of AI agents paying x402 services per call: USDC on Base and other chains, and CCD on Concordium (a facilitator that checks the seller's Verified by Concordium badge,",
+      "score": 38,
+      "verifiedBy": [
+        "402",
+        "x402",
+        "usdc",
+        "base"
+      ],
+      "crossVerified": true,
+      "sourcesForTopic": [
+        "GitHub",
+        "Hacker News"
+      ]
+    },
+    {
+      "id": "hn-47850788",
+      "kind": "discussion",
+      "tag": "前沿反脆弱",
+      "source": "Hacker News",
+      "dim": "D12",
+      "title": "Show HN: DialtoneApp Network, card payments for bot commerce",
+      "url": "https://news.ycombinator.com/item?id=47850788",
+      "at": "2026-04-21T16:09:14Z",
+      "points": 2,
+      "comments": 0,
+      "score": 37,
+      "verifiedBy": [],
+      "crossVerified": false,
+      "sourcesForTopic": [
+        "Hacker News"
+      ]
+    },
+    {
+      "id": "gh-1086868042",
+      "kind": "repo",
+      "tag": "前沿补漏",
+      "source": "GitHub",
+      "dim": "D12",
+      "title": "nuwa-protocol/x402-exec",
+      "url": "https://github.com/nuwa-protocol/x402-exec",
+      "at": "2026-12-11T05:15:06Z",
+      "stars": 13,
+      "desc": "x402-exec is a programmable settlement framework for x402 protocol, combining payment verification, Hook-based business logic, and facilitator incentives in atomic transactions.",
+      "score": 36.87676821406943,
+      "verifiedBy": [
+        "402",
+        "x402",
+        "base"
+      ],
+      "crossVerified": true,
+      "sourcesForTopic": [
+        "GitHub",
+        "Hacker News"
+      ]
+    },
+    {
+      "id": "gh-1492838976",
+      "kind": "repo",
+      "tag": "支付轨道",
+      "source": "GitHub",
+      "dim": "D01",
+      "title": "Petrusmartins/lion-oracle-x402-client",
+      "url": "https://github.com/Petrusmartins/lion-oracle-x402-client",
+      "at": "2026-12-11T15:28:54Z",
+      "stars": 0,
+      "desc": "Autonomous Base network market intelligence & pre-trade ERC-20 honeypot auditor settled via x402 USDC and MCP.",
+      "score": 36,
+      "verifiedBy": [
+        "402",
+        "x402",
+        "mcp",
+        "usdc",
+        "base"
+      ],
+      "crossVerified": true,
+      "sourcesForTopic": [
+        "GitHub",
+        "Hacker News"
+      ]
+    },
+    {
+      "id": "gh-1245564745",
+      "kind": "repo",
+      "tag": "前沿补漏",
+      "source": "GitHub",
+      "dim": "D02",
+      "title": "CSOAI-ORG/agent-x402-paywall-mcp",
+      "url": "https://github.com/CSOAI-ORG/agent-x402-paywall-mcp",
+      "at": "2026-12-08T04:08:14Z",
+      "stars": 0,
+      "desc": "🔌 Exposes HTTP 402 + on-chain settlement — pay-per-call for agents",
+      "score": 34,
+      "verifiedBy": [
+        "402",
+        "x402",
+        "mcp",
+        "pay-per-call"
+      ],
+      "crossVerified": true,
+      "sourcesForTopic": [
+        "GitHub",
+        "Hacker News"
+      ]
+    },
+    {
+      "id": "hn-47891447",
+      "kind": "discussion",
+      "tag": "前沿反脆弱",
+      "source": "Hacker News",
+      "dim": "D12",
+      "title": "Show HN: TurbineFi – Build, Backtest, Deploy Prediction Market Strategies",
+      "url": "https://www.turbinefi.com",
+      "at": "2026-04-24T15:17:29Z",
+      "points": 4,
+      "comments": 0,
+      "score": 32,
+      "verifiedBy": [],
+      "crossVerified": false,
+      "sourcesForTopic": [
+        "Hacker News"
+      ]
+    },
+    {
+      "id": "gh-1245634205",
+      "kind": "repo",
+      "tag": "前沿补漏",
+      "source": "GitHub",
+      "dim": "D02",
+      "title": "Council-of-AI-CSOAI-org/csoai-x402-wrap-mcp",
+      "url": "https://github.com/Council-of-AI-CSOAI-org/csoai-x402-wrap-mcp",
+      "at": "2026-12-08T04:11:58Z",
+      "stars": 0,
+      "desc": "🔌 Exposes MEOK x402 Wrap over MCP — 1-line USDC paywall for any FastMCP tool. MIT. By MEOK AI Labs.",
+      "score": 32,
+      "verifiedBy": [
+        "402",
+        "x402",
+        "mcp",
+        "usdc"
+      ],
+      "crossVerified": true,
+      "sourcesForTopic": [
+        "GitHub",
+        "Hacker News"
+      ]
+    },
+    {
+      "id": "gh-1352474989",
+      "kind": "repo",
+      "tag": "前沿补漏",
+      "source": "GitHub",
+      "dim": "D02",
+      "title": "kevin2003050666-coder/x402-micro-tollgate",
+      "url": "https://github.com/kevin2003050666-coder/x402-micro-tollgate",
+      "at": "2026-09-05T05:25:14Z",
+      "stars": 0,
+      "desc": "Drop-in HTTP 402 + MCP paywall. Point it at any existing API; agents pay USDC per call.",
+      "score": 32,
+      "verifiedBy": [
+        "402",
+        "x402",
+        "mcp",
+        "usdc"
+      ],
+      "crossVerified": true,
+      "sourcesForTopic": [
+        "GitHub",
+        "Hacker News"
+      ]
+    },
+    {
+      "id": "gh-1298209550",
+      "kind": "repo",
+      "tag": "前沿补漏",
+      "source": "GitHub",
+      "dim": "D12",
+      "title": "nirholas/robinhood-chain-x402",
+      "url": "https://github.com/nirholas/robinhood-chain-x402",
+      "at": "2026-12-10T10:00:13Z",
+      "stars": 9,
+      "desc": "hood402: TypeScript x402 payments in USDG on Robinhood Chain (chain ID 4663). Express and Hono paywall middleware, a paying fetch client with a spend cap, and a self-hostable facil",
+      "score": 32,
+      "verifiedBy": [
+        "402",
+        "x402"
+      ],
+      "crossVerified": true,
+      "sourcesForTopic": [
+        "GitHub",
+        "Hacker News"
+      ]
+    },
+    {
+      "id": "gh-1356333517",
+      "kind": "repo",
+      "tag": "前沿补漏",
+      "source": "GitHub",
+      "dim": "D12",
+      "title": "nirholas/loxley",
+      "url": "https://github.com/nirholas/loxley",
+      "at": "2026-12-10T23:34:04Z",
+      "stars": 6,
+      "desc": "Open-source x402 payment rail for Robinhood Chain: a self-hostable facilitator, failover router SDK, settlement explorer and per-request escrow for USDG payments on eip155:4663, pl",
+      "score": 31.07058824008554,
+      "verifiedBy": [
+        "402",
+        "x402"
+      ],
+      "crossVerified": true,
+      "sourcesForTopic": [
+        "GitHub",
+        "Hacker News"
+      ]
+    },
+    {
+      "id": "hn-49651636",
+      "kind": "discussion",
+      "tag": "需求信号",
+      "source": "Hacker News",
+      "dim": "D11",
+      "title": "Show HN: Socks Proxy for AI Agents",
+      "url": "https://x402socks.com/",
+      "at": "2026-09-10T23:42:40Z",
+      "points": 2,
+      "comments": 3,
+      "score": 31,
+      "verifiedBy": [],
+      "crossVerified": false,
+      "sourcesForTopic": [
+        "Hacker News"
+      ]
+    },
+    {
+      "id": "gh-1072837217",
+      "kind": "repo",
+      "tag": "前沿补漏",
+      "source": "GitHub",
+      "dim": "D12",
+      "title": "michielpost/x402-dev",
+      "url": "https://github.com/michielpost/x402-dev",
+      "at": "2026-12-11T10:15:27Z",
+      "stars": 5,
+      "desc": "List of x402 facilitators and awesome projects",
+      "score": 30.668907502301863,
+      "verifiedBy": [
+        "402",
+        "x402"
+      ],
+      "crossVerified": true,
+      "sourcesForTopic": [
+        "GitHub",
+        "Hacker News"
+      ]
+    },
+    {
+      "id": "hn-50276639",
+      "kind": "discussion",
+      "tag": "需求信号",
+      "source": "Hacker News",
+      "dim": "D11",
+      "title": "Show HN: X402 integrations for an AI-agent data API, checked in a clean room",
+      "url": "https://www.blockchainiq.co/blog/x402-integrations-from-the-build-bounty",
+      "at": "2026-10-28T16:50:10Z",
+      "points": 1,
+      "comments": 0,
+      "score": 30.5,
+      "verifiedBy": [
+        "402",
+        "x402"
+      ],
+      "crossVerified": true,
+      "sourcesForTopic": [
+        "GitHub",
+        "Hacker News"
+      ]
+    },
+    {
+      "id": "hn-47931930",
+      "kind": "discussion",
+      "tag": "前沿反脆弱",
+      "source": "Hacker News",
+      "dim": "D12",
+      "title": "Show HN: Delegare – let AI agents pay safely (x402, AP2 – base/USDC and Stripe)",
+      "url": "https://delegare.dev/",
+      "at": "2026-04-28T08:44:43Z",
+      "points": 1,
+      "comments": 0,
+      "score": 30.5,
+      "verifiedBy": [
+        "402",
+        "x402",
+        "usdc",
+        "base"
+      ],
+      "crossVerified": true,
+      "sourcesForTopic": [
+        "GitHub",
+        "Hacker News"
+      ]
+    },
+    {
+      "id": "hn-49523765",
+      "kind": "discussion",
+      "tag": "需求信号",
+      "source": "Hacker News",
+      "dim": "D11",
+      "title": "Show HN: Orthogonal – One integration for agents to discover and pay for APIs",
+      "url": "https://www.orthogonal.com/",
+      "at": "2026-09-01T15:56:23Z",
+      "points": 12,
+      "comments": 0,
+      "score": 30,
+      "verifiedBy": [],
+      "crossVerified": false,
+      "sourcesForTopic": [
+        "Hacker News"
+      ]
+    }
+  ],
+  "campaign": {
+    "goal": "跑通第一笔「外部真实付款」进支付宝，并复现成被动收益管道（金额再小也算数；但自刷不算）",
+    "rule": "不自刷冒充收益 / 不粉饰 0 单 / 候选≠立项 / 凭数据不拍脑袋 / 零 WorkBuddy 积分",
+    "baseline": "6 个 SKU 在线双轨（支付宝402 + x402 USDC→TP钱包）｜发现层齐｜外部真实付费 0 单（/stats 实测）",
+    "milestones": [
+      [
+        "M0",
+        "收款门可付：真人扫码至少完成一笔",
+        "进行中"
+      ],
+      [
+        "M1",
+        "外部真实曝光入口：涌现奖作品(截止12-06) + Skill市场 + 自有域名被索引",
+        "待推进"
+      ],
+      [
+        "M2",
+        "第一笔外部真实付款进支付宝 = 成绩线（AI 不自付款冒充）",
+        "未达成"
+      ],
+      [
+        "M3",
+        "复现第二笔 = 被动管道闭环成立",
+        "未达成"
+      ]
+    ],
+    "lessons": [
+      "全网 2026 实测：x402 Bazaar 96.5% 服务零真实付费；独立卖家生态月 GMV≈$11,748；头部10家占89%",
+      "agent 找付费服务去 Bazaar/Agentic.Market/x402scan，不读自建 llms.txt；且进目录要「先有一笔已结算付费」=死锁",
+      "结论：第一笔真钱不靠继续加 SKU / 造发现层，靠「确定性真钱通道 + 已有真实流量的平台」",
+      "确定性最高且真钱回支付宝：支付宝「智能体涌现奖」(官1000万/季度入围现金/金点子2000元/入围接阿宝10亿用户持续变现)"
+    ],
+    "log": [
+      "2026-11-07 定位并修复 alipay.trade.precreate 时间戳真 bug（isoCn 带 +08:00 尾巴→invalid-timestamp）；主网关部署 aac20b0f，错误前进至 invalid-signature（签名/商户权限层，待核，不谎报已通）",
+      "2026-11-07 情报机升级 v1.1：每日报告加「距第一笔真钱作战看板」+「今日自主封装资产候选（按咱规矩：命名/三基因/价值铁律/合规三硬线）」，全程零积分"
+    ]
+  },
+  "opportunities": [
+    {
+      "from": "GitHub",
+      "title": "jukky-source/wealth-agent",
+      "url": "https://github.com/jukky-source/wealth-agent",
+      "category": "search/data/clean",
+      "evidence": "★0",
+      "gain": 19,
+      "nameSuggest": "规鉴·Search（代号，待查重后定名）",
+      "wrap": "确定性规则引擎 + 402 双轨 ¥2/次 + SKILL.md 三基因 + 合规三硬线 + 免责声明",
+      "compliance": "仅萃取「品类/公开规范」，不抄开源代码或文案（零侵权）；不存用户文本（零隐私）；依赖全免商用",
+      "gate": "候选≠立项：须「真实需求证据 + 能回答『这能让真钱进账吗』」过闸才封装上线",
+      "sourceRepo": "jukky-source/wealth-agent"
+    },
+    {
+      "from": "GitHub",
+      "title": "ciperx/pluck-mcp-x402-starter",
+      "url": "https://github.com/ciperx/pluck-mcp-x402-starter",
+      "category": "extract/markdown",
+      "evidence": "★0",
+      "gain": 17,
+      "nameSuggest": "规鉴·Extract（代号，待查重后定名）",
+      "wrap": "确定性规则引擎 + 402 双轨 ¥2/次 + SKILL.md 三基因 + 合规三硬线 + 免责声明",
+      "compliance": "仅萃取「品类/公开规范」，不抄开源代码或文案（零侵权）；不存用户文本（零隐私）；依赖全免商用",
+      "gate": "候选≠立项：须「真实需求证据 + 能回答『这能让真钱进账吗』」过闸才封装上线",
+      "sourceRepo": "ciperx/pluck-mcp-x402-starter"
+    },
+    {
+      "from": "Hacker News",
+      "title": "Show HN: X402 integrations for an AI-agent data API, checked in a clean room",
+      "url": "https://www.blockchainiq.co/blog/x402-integrations-from-the-build-bounty",
+      "category": "data/clean",
+      "evidence": "▲1/💬0",
+      "gain": 9,
+      "nameSuggest": "规鉴·Data（代号，待查重后定名）",
+      "wrap": "确定性规则引擎 + 402 双轨 ¥2/次 + SKILL.md 三基因 + 合规三硬线 + 免责声明",
+      "compliance": "仅萃取「品类/公开规范」，不抄开源代码或文案（零侵权）；不存用户文本（零隐私）；依赖全免商用",
+      "gate": "候选≠立项：须「真实需求证据 + 能回答『这能让真钱进账吗』」过闸才封装上线",
+      "sourceRepo": null
+    },
+    {
+      "from": "GitHub",
+      "title": "Fizzl13/x402-examples",
+      "url": "https://github.com/Fizzl13/x402-examples",
+      "category": "chain",
+      "evidence": "★0",
+      "gain": 6,
+      "nameSuggest": "规鉴·Chain（代号，待查重后定名）",
+      "wrap": "确定性规则引擎 + 402 双轨 ¥2/次 + SKILL.md 三基因 + 合规三硬线 + 免责声明",
+      "compliance": "仅萃取「品类/公开规范」，不抄开源代码或文案（零侵权）；不存用户文本（零隐私）；依赖全免商用",
+      "gate": "候选≠立项：须「真实需求证据 + 能回答『这能让真钱进账吗』」过闸才封装上线",
+      "sourceRepo": "Fizzl13/x402-examples"
+    },
+    {
+      "from": "GitHub",
+      "title": "AgentProbe/ucp-commerce-validator",
+      "url": "https://github.com/AgentProbe/ucp-commerce-validator",
+      "category": "validate",
+      "evidence": "★0",
+      "gain": 5,
+      "nameSuggest": "规鉴·Validate（代号，待查重后定名）",
+      "wrap": "确定性规则引擎 + 402 双轨 ¥2/次 + SKILL.md 三基因 + 合规三硬线 + 免责声明",
+      "compliance": "仅萃取「品类/公开规范」，不抄开源代码或文案（零侵权）；不存用户文本（零隐私）；依赖全免商用",
+      "gate": "候选≠立项：须「真实需求证据 + 能回答『这能让真钱进账吗』」过闸才封装上线",
+      "sourceRepo": "AgentProbe/ucp-commerce-validator"
+    }
+  ],
+  "teardown": null
+}

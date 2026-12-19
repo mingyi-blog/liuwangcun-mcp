@@ -1,0 +1,675 @@
+{
+  "date": "2026-12-07",
+  "generatedAt": "2026-12-07T08:41:21.206Z",
+  "engine": "kanshi-intel v1.4 · deterministic · zero-LLM · zero-credit · 7-capability-verified + daily-teardown + crossday-dedup",
+  "capabilityNote": "7 项承继（原任务）+ 1 项新增（每日开源拆解）+ 成长三律",
+  "version": "v1.6",
+  "changelog": [
+    "2026-11-13 v1.6 · 情报搜索引擎（阶段1可检索索引站 + 阶段2跨源破茧印证合并）：主题级跨源交叉验证（≥2 独立源命中同主题→印证）；新增情报检索/跨源印证能力；零积分合规、不碰灰区爬虫",
+    "2026-11-12 v1.5 · 植入成长三律（自我学习/自我反省/自我超越）；GitHub Search 支持只读 token 提额（根治 CF 共享 IP 403 准备）；版本只升不降自检",
+    "2026-11-12 v1.4 · 开放维度轮采 + 跨天去重 + 精选池验活 + rotation 标记排除虚高",
+    "2026-11-07 v1.3 · 7 能力承继 + 每日开源拆解",
+    "2026-11-07 v1.2 · Service Binding 直连主网关自动验收"
+  ],
+  "learnings": {
+    "failures": [],
+    "kwHit": {
+      "402": 17,
+      "x402": 17,
+      "micropayment": 3,
+      "usdc": 14,
+      "base": 8,
+      "facilitator": 10,
+      "pay-per-call": 5,
+      "mcp": 7
+    }
+  },
+  "reflect": "> 本节律只照真实数据，不拍脑袋。以下每条都来自今日实测，不是自述。\n\n- **真钱照**：今日真实付费仍为 **0 单**（/stats 实测）。不是没跑，是还没被外部买方调用——这是唯一成绩判据，0 就写 0，不粉饰。\n- **源健康照**：全部真实源健康 ✅。GitHub 类 （未认证免费额度，今日未触发限流）。\n- **学习照**：词库增益条目 0 个（历史 TOP 信号命中回馈）；近期失败样本 0 条（近 30 天）。越跑越认路。\n- **候选照**：今日自主封装候选 5 个、开源拆解 0/0 个成功。候选≠立项：够真钱判据才封装，不拿忙碌冒充进展。\n- **超越照**：当前版本 v1.6，Changelog 钉死只升不降；下次部署低于此版本自动验收标 ⚠️ 回退。\n\n> 反省结论：今天是「采集正确、真钱未到」的一天。该补的（403 根治）已选 B 推进，该守的（0 单不粉饰）已守。继续等外部真钱进支付宝。",
+  "health": [
+    {
+      "source": "rotation:G4",
+      "ok": true,
+      "status": "dims=D12,D02,D05,D13"
+    },
+    {
+      "source": "hn:x402",
+      "ok": true
+    },
+    {
+      "source": "hn:frontier",
+      "ok": true
+    },
+    {
+      "source": "gh:payment-rail",
+      "ok": true
+    },
+    {
+      "source": "gh:skill-std",
+      "ok": true
+    },
+    {
+      "source": "gh:mcp-paywall",
+      "ok": true
+    },
+    {
+      "source": "gh:facilitator",
+      "ok": true
+    },
+    {
+      "source": "gh:newproto",
+      "ok": true
+    },
+    {
+      "source": "gh:escrow",
+      "ok": true
+    },
+    {
+      "source": "anthropics/skills",
+      "ok": true,
+      "status": 200
+    }
+  ],
+  "totalRaw": 100,
+  "totalUniq": 97,
+  "byTag": {
+    "前沿补漏": 30,
+    "支付轨道": 15,
+    "需求信号": 15,
+    "前沿反脆弱": 12,
+    "标准规范": 15,
+    "新协议发现": 5,
+    "任务担保": 5
+  },
+  "crossVerify": {
+    "verifiedTopics": [
+      "402",
+      "x402",
+      "usdc",
+      "base",
+      "pay-per-call",
+      "mcp"
+    ],
+    "topicCount": 6,
+    "verifiedCount": 60,
+    "total": 97
+  },
+  "ownStats": {
+    "alipay402PaidCalls": 0,
+    "x402PaidCalls": 0
+  },
+  "skillsFingerprint": {
+    "bytes": 5547,
+    "head": "> **Note:** This repository contains Anthropic's implementation of skills for Cl"
+  },
+  "top": [
+    {
+      "id": "gh-1191538392",
+      "kind": "repo",
+      "tag": "前沿补漏",
+      "source": "GitHub",
+      "dim": "D12",
+      "title": "Sperax/USDs-x402-facilitator",
+      "url": "https://github.com/Sperax/USDs-x402-facilitator",
+      "at": "2026-12-06T06:13:07Z",
+      "stars": 14,
+      "desc": "x402 payment facilitator — verifies and settles EIP-3009 USDC micropayments on Base, Arbitrum, and Ethereum.",
+      "score": 55.05654755433409,
+      "verifiedBy": [
+        "402",
+        "x402",
+        "usdc",
+        "base"
+      ],
+      "crossVerified": true,
+      "sourcesForTopic": [
+        "GitHub",
+        "Hacker News"
+      ]
+    },
+    {
+      "id": "gh-1475749226",
+      "kind": "repo",
+      "tag": "前沿补漏",
+      "source": "GitHub",
+      "dim": "D12",
+      "title": "yuhanbae/domainscan-x402",
+      "url": "https://github.com/yuhanbae/domainscan-x402",
+      "at": "2026-12-06T20:10:13Z",
+      "stars": 0,
+      "desc": "Pay-per-call passive domain-exposure snapshot for AI agents. x402 v2 USDC on Base, keyless PayAI facilitator, free preview in every 402.",
+      "score": 48,
+      "verifiedBy": [
+        "402",
+        "x402",
+        "usdc",
+        "base",
+        "pay-per-call"
+      ],
+      "crossVerified": true,
+      "sourcesForTopic": [
+        "GitHub",
+        "Hacker News"
+      ]
+    },
+    {
+      "id": "gh-1485670031",
+      "kind": "repo",
+      "tag": "支付轨道",
+      "source": "GitHub",
+      "dim": "D01",
+      "title": "hpower2/iafri-x402-mcp",
+      "url": "https://github.com/hpower2/iafri-x402-mcp",
+      "at": "2026-12-07T08:30:25Z",
+      "stars": 0,
+      "desc": "Zero-dependency MCP bridge to 128 live pay-per-call x402 v2 & MPP tools on Base/Solana USDC ($0.001-$0.05/call)",
+      "score": 46,
+      "verifiedBy": [
+        "402",
+        "x402",
+        "usdc",
+        "base",
+        "pay-per-call",
+        "mcp"
+      ],
+      "crossVerified": true,
+      "sourcesForTopic": [
+        "GitHub",
+        "Hacker News"
+      ]
+    },
+    {
+      "id": "gh-1346745095",
+      "kind": "repo",
+      "tag": "前沿补漏",
+      "source": "GitHub",
+      "dim": "D02",
+      "title": "jegamboafuentes/x402dispatcher",
+      "url": "https://github.com/jegamboafuentes/x402dispatcher",
+      "at": "2026-09-20T02:13:24Z",
+      "stars": 0,
+      "desc": "x402dispatcher is a Bazaar aggregator for AI agents. It discovers paywalled APIs from the Coinbase x402 catalog, wraps them as MCP tools, settles USDC micropayments on Base, and ke",
+      "score": 46,
+      "verifiedBy": [
+        "402",
+        "x402",
+        "usdc",
+        "base",
+        "mcp"
+      ],
+      "crossVerified": true,
+      "sourcesForTopic": [
+        "GitHub",
+        "Hacker News"
+      ]
+    },
+    {
+      "id": "gh-1485910447",
+      "kind": "repo",
+      "tag": "前沿补漏",
+      "source": "GitHub",
+      "dim": "D12",
+      "title": "giovannajasmin/awesome-x402-solana",
+      "url": "https://github.com/giovannajasmin/awesome-x402-solana",
+      "at": "2026-12-06T15:46:12Z",
+      "stars": 0,
+      "desc": "Awesome x402 Solana (2027): curated SDKs, facilitators, templates, agent wallets and guides to accept USDC micropayments for APIs and AI agents on Solana.",
+      "score": 44,
+      "verifiedBy": [
+        "402",
+        "x402",
+        "usdc"
+      ],
+      "crossVerified": true,
+      "sourcesForTopic": [
+        "GitHub",
+        "Hacker News"
+      ]
+    },
+    {
+      "id": "hn-49737113",
+      "kind": "discussion",
+      "tag": "需求信号",
+      "source": "Hacker News",
+      "dim": "D11",
+      "title": "Show HN: Nexus-Arc – pay-per-call and job escrow for AI agents on Arc",
+      "url": "https://nexus-arc.pryx.dev/",
+      "at": "2026-09-17T06:28:52Z",
+      "points": 1,
+      "comments": 0,
+      "score": 42.5,
+      "verifiedBy": [
+        "pay-per-call"
+      ],
+      "crossVerified": true,
+      "sourcesForTopic": [
+        "GitHub",
+        "Hacker News"
+      ]
+    },
+    {
+      "id": "gh-1088012709",
+      "kind": "repo",
+      "tag": "前沿补漏",
+      "source": "GitHub",
+      "dim": "D12",
+      "title": "AceDataCloud/FacilitatorX402",
+      "url": "https://github.com/AceDataCloud/FacilitatorX402",
+      "at": "2026-12-06T06:40:55Z",
+      "stars": 4,
+      "desc": "X402 payment facilitator for AI API billing with Solana USDC and Base USDC support.",
+      "score": 42.19382002601611,
+      "verifiedBy": [
+        "402",
+        "x402",
+        "usdc",
+        "base"
+      ],
+      "crossVerified": true,
+      "sourcesForTopic": [
+        "GitHub",
+        "Hacker News"
+      ]
+    },
+    {
+      "id": "gh-1409584225",
+      "kind": "repo",
+      "tag": "前沿补漏",
+      "source": "GitHub",
+      "dim": "D12",
+      "title": "ShinjukuStaition/shinjuku-shield",
+      "url": "https://github.com/ShinjukuStaition/shinjuku-shield",
+      "at": "2026-12-07T00:51:37Z",
+      "stars": 11,
+      "desc": "Shinjuku Shield: the private x402 facilitator, inside your agent. Shield, pay, and unshield USDC on Solana. Self-custody, Tor built in.",
+      "score": 40.47508747628575,
+      "verifiedBy": [
+        "402",
+        "x402",
+        "usdc"
+      ],
+      "crossVerified": true,
+      "sourcesForTopic": [
+        "GitHub",
+        "Hacker News"
+      ]
+    },
+    {
+      "id": "gh-1486725790",
+      "kind": "repo",
+      "tag": "支付轨道",
+      "source": "GitHub",
+      "dim": "D01",
+      "title": "Dgbangba/biq-agent-tools",
+      "url": "https://github.com/Dgbangba/biq-agent-tools",
+      "at": "2026-12-07T08:00:39Z",
+      "stars": 0,
+      "desc": "Blockchain IQ pay-per-call market intelligence as Vercel AI SDK tools (x402, USDC on Base). Happy Holidays Build Contest entry.",
+      "score": 40,
+      "verifiedBy": [
+        "402",
+        "x402",
+        "usdc",
+        "base",
+        "pay-per-call"
+      ],
+      "crossVerified": true,
+      "sourcesForTopic": [
+        "GitHub",
+        "Hacker News"
+      ]
+    },
+    {
+      "id": "gh-1387446974",
+      "kind": "repo",
+      "tag": "前沿补漏",
+      "source": "GitHub",
+      "dim": "D12",
+      "title": "Fizzl13/x402-examples",
+      "url": "https://github.com/Fizzl13/x402-examples",
+      "at": "2026-12-07T06:46:43Z",
+      "stars": 0,
+      "desc": "Open examples of AI agents paying x402 services per call: USDC on Base and other chains, and CCD on Concordium (a facilitator that checks the seller's Verified by Concordium badge,",
+      "score": 38,
+      "verifiedBy": [
+        "402",
+        "x402",
+        "usdc",
+        "base"
+      ],
+      "crossVerified": true,
+      "sourcesForTopic": [
+        "GitHub",
+        "Hacker News"
+      ]
+    },
+    {
+      "id": "hn-47850788",
+      "kind": "discussion",
+      "tag": "前沿反脆弱",
+      "source": "Hacker News",
+      "dim": "D12",
+      "title": "Show HN: DialtoneApp Network, card payments for bot commerce",
+      "url": "https://news.ycombinator.com/item?id=47850788",
+      "at": "2026-04-21T16:09:14Z",
+      "points": 2,
+      "comments": 0,
+      "score": 37,
+      "verifiedBy": [],
+      "crossVerified": false,
+      "sourcesForTopic": [
+        "Hacker News"
+      ]
+    },
+    {
+      "id": "gh-1486508222",
+      "kind": "repo",
+      "tag": "支付轨道",
+      "source": "GitHub",
+      "dim": "D01",
+      "title": "dev-shiki/pod-intel-mcp",
+      "url": "https://github.com/dev-shiki/pod-intel-mcp",
+      "at": "2026-12-07T08:00:33Z",
+      "stars": 0,
+      "desc": "POD Intel MCP Server (x402 Base USDC), OpenAPI 3.1 & n8n Export Customs Reconciler",
+      "score": 36,
+      "verifiedBy": [
+        "402",
+        "x402",
+        "usdc",
+        "base",
+        "mcp"
+      ],
+      "crossVerified": true,
+      "sourcesForTopic": [
+        "GitHub",
+        "Hacker News"
+      ]
+    },
+    {
+      "id": "gh-1383480101",
+      "kind": "repo",
+      "tag": "前沿补漏",
+      "source": "GitHub",
+      "dim": "D12",
+      "title": "tolgayayci/rail402",
+      "url": "https://github.com/tolgayayci/rail402",
+      "at": "2026-12-06T16:58:04Z",
+      "stars": 2,
+      "desc": "x402 facilitator and Bazaar discovery for Stellar: verify and settle pay-per-request payments with sponsored fees, and find paid APIs and MCP tools.",
+      "score": 34.862727528317976,
+      "verifiedBy": [
+        "402",
+        "x402",
+        "mcp"
+      ],
+      "crossVerified": true,
+      "sourcesForTopic": [
+        "GitHub",
+        "Hacker News"
+      ]
+    },
+    {
+      "id": "gh-1161713950",
+      "kind": "repo",
+      "tag": "前沿补漏",
+      "source": "GitHub",
+      "dim": "D12",
+      "title": "nirholas/modelcontextprotocol.name",
+      "url": "https://github.com/nirholas/modelcontextprotocol.name",
+      "at": "2026-12-06T04:45:39Z",
+      "stars": 21,
+      "desc": "Registry content for modelcontextprotocol.name: a Sperax x402 facilitator listing and the facilitator source.",
+      "score": 34.05453608493323,
+      "verifiedBy": [
+        "402",
+        "x402"
+      ],
+      "crossVerified": true,
+      "sourcesForTopic": [
+        "GitHub",
+        "Hacker News"
+      ]
+    },
+    {
+      "id": "gh-1245564745",
+      "kind": "repo",
+      "tag": "前沿补漏",
+      "source": "GitHub",
+      "dim": "D02",
+      "title": "CSOAI-ORG/agent-x402-paywall-mcp",
+      "url": "https://github.com/CSOAI-ORG/agent-x402-paywall-mcp",
+      "at": "2026-12-07T02:17:55Z",
+      "stars": 0,
+      "desc": "🔌 Exposes HTTP 402 + on-chain settlement — pay-per-call for agents",
+      "score": 34,
+      "verifiedBy": [
+        "402",
+        "x402",
+        "pay-per-call",
+        "mcp"
+      ],
+      "crossVerified": true,
+      "sourcesForTopic": [
+        "GitHub",
+        "Hacker News"
+      ]
+    },
+    {
+      "id": "gh-1431170972",
+      "kind": "repo",
+      "tag": "前沿补漏",
+      "source": "GitHub",
+      "dim": "D12",
+      "title": "FTHTrading/genesis402-stellar-facilitator",
+      "url": "https://github.com/FTHTrading/genesis402-stellar-facilitator",
+      "at": "2026-12-07T07:12:05Z",
+      "stars": 0,
+      "desc": "Non-custodial x402 payment facilitator for Stellar USDC via Soroban auth entries, atomic settlement contract, and Bazaar-style discovery.",
+      "score": 34,
+      "verifiedBy": [
+        "402",
+        "x402",
+        "usdc"
+      ],
+      "crossVerified": true,
+      "sourcesForTopic": [
+        "GitHub",
+        "Hacker News"
+      ]
+    },
+    {
+      "id": "gh-1373341792",
+      "kind": "repo",
+      "tag": "前沿补漏",
+      "source": "GitHub",
+      "dim": "D12",
+      "title": "HelpRent/solana-usdc-payments",
+      "url": "https://github.com/HelpRent/solana-usdc-payments",
+      "at": "2026-12-06T06:04:33Z",
+      "stars": 0,
+      "desc": "USDC payments on Solana mainnet for AI agents (x402, facilitator as fee payer) and for people (Solana Pay checkout). Live at helprentdanang.com.",
+      "score": 34,
+      "verifiedBy": [
+        "402",
+        "x402",
+        "usdc"
+      ],
+      "crossVerified": true,
+      "sourcesForTopic": [
+        "GitHub",
+        "Hacker News"
+      ]
+    },
+    {
+      "id": "hn-47891447",
+      "kind": "discussion",
+      "tag": "前沿反脆弱",
+      "source": "Hacker News",
+      "dim": "D12",
+      "title": "Show HN: TurbineFi – Build, Backtest, Deploy Prediction Market Strategies",
+      "url": "https://www.turbinefi.com",
+      "at": "2026-04-24T15:17:29Z",
+      "points": 4,
+      "comments": 0,
+      "score": 32,
+      "verifiedBy": [],
+      "crossVerified": false,
+      "sourcesForTopic": [
+        "Hacker News"
+      ]
+    },
+    {
+      "id": "gh-1245634205",
+      "kind": "repo",
+      "tag": "前沿补漏",
+      "source": "GitHub",
+      "dim": "D02",
+      "title": "Council-of-AI-CSOAI-org/csoai-x402-wrap-mcp",
+      "url": "https://github.com/Council-of-AI-CSOAI-org/csoai-x402-wrap-mcp",
+      "at": "2026-12-07T02:19:09Z",
+      "stars": 0,
+      "desc": "🔌 Exposes MEOK x402 Wrap over MCP — 1-line USDC paywall for any FastMCP tool. MIT. By MEOK AI Labs.",
+      "score": 32,
+      "verifiedBy": [
+        "402",
+        "x402",
+        "usdc",
+        "mcp"
+      ],
+      "crossVerified": true,
+      "sourcesForTopic": [
+        "GitHub",
+        "Hacker News"
+      ]
+    },
+    {
+      "id": "gh-1352474989",
+      "kind": "repo",
+      "tag": "前沿补漏",
+      "source": "GitHub",
+      "dim": "D02",
+      "title": "kevin2003050666-coder/x402-micro-tollgate",
+      "url": "https://github.com/kevin2003050666-coder/x402-micro-tollgate",
+      "at": "2026-09-05T05:25:14Z",
+      "stars": 0,
+      "desc": "Drop-in HTTP 402 + MCP paywall. Point it at any existing API; agents pay USDC per call.",
+      "score": 32,
+      "verifiedBy": [
+        "402",
+        "x402",
+        "usdc",
+        "mcp"
+      ],
+      "crossVerified": true,
+      "sourcesForTopic": [
+        "GitHub",
+        "Hacker News"
+      ]
+    }
+  ],
+  "campaign": {
+    "goal": "跑通第一笔「外部真实付款」进支付宝，并复现成被动收益管道（金额再小也算数；但自刷不算）",
+    "rule": "不自刷冒充收益 / 不粉饰 0 单 / 候选≠立项 / 凭数据不拍脑袋 / 零 WorkBuddy 积分",
+    "baseline": "6 个 SKU 在线双轨（支付宝402 + x402 USDC→TP钱包）｜发现层齐｜外部真实付费 0 单（/stats 实测）",
+    "milestones": [
+      [
+        "M0",
+        "收款门可付：真人扫码至少完成一笔",
+        "进行中"
+      ],
+      [
+        "M1",
+        "外部真实曝光入口：涌现奖作品(截止12-06) + Skill市场 + 自有域名被索引",
+        "待推进"
+      ],
+      [
+        "M2",
+        "第一笔外部真实付款进支付宝 = 成绩线（AI 不自付款冒充）",
+        "未达成"
+      ],
+      [
+        "M3",
+        "复现第二笔 = 被动管道闭环成立",
+        "未达成"
+      ]
+    ],
+    "lessons": [
+      "全网 2026 实测：x402 Bazaar 96.5% 服务零真实付费；独立卖家生态月 GMV≈$11,748；头部10家占89%",
+      "agent 找付费服务去 Bazaar/Agentic.Market/x402scan，不读自建 llms.txt；且进目录要「先有一笔已结算付费」=死锁",
+      "结论：第一笔真钱不靠继续加 SKU / 造发现层，靠「确定性真钱通道 + 已有真实流量的平台」",
+      "确定性最高且真钱回支付宝：支付宝「智能体涌现奖」(官1000万/季度入围现金/金点子2000元/入围接阿宝10亿用户持续变现)"
+    ],
+    "log": [
+      "2026-11-07 定位并修复 alipay.trade.precreate 时间戳真 bug（isoCn 带 +08:00 尾巴→invalid-timestamp）；主网关部署 aac20b0f，错误前进至 invalid-signature（签名/商户权限层，待核，不谎报已通）",
+      "2026-11-07 情报机升级 v1.1：每日报告加「距第一笔真钱作战看板」+「今日自主封装资产候选（按咱规矩：命名/三基因/价值铁律/合规三硬线）」，全程零积分"
+    ]
+  },
+  "opportunities": [
+    {
+      "from": "GitHub",
+      "title": "jukky-source/wealth-agent",
+      "url": "https://github.com/jukky-source/wealth-agent",
+      "category": "search/data/clean",
+      "evidence": "★0",
+      "gain": 19,
+      "nameSuggest": "规鉴·Search（代号，待查重后定名）",
+      "wrap": "确定性规则引擎 + 402 双轨 ¥2/次 + SKILL.md 三基因 + 合规三硬线 + 免责声明",
+      "compliance": "仅萃取「品类/公开规范」，不抄开源代码或文案（零侵权）；不存用户文本（零隐私）；依赖全免商用",
+      "gate": "候选≠立项：须「真实需求证据 + 能回答『这能让真钱进账吗』」过闸才封装上线",
+      "sourceRepo": "jukky-source/wealth-agent"
+    },
+    {
+      "from": "GitHub",
+      "title": "AceDataCloud/FacilitatorX402",
+      "url": "https://github.com/AceDataCloud/FacilitatorX402",
+      "category": "data",
+      "evidence": "★4",
+      "gain": 7.096910013008056,
+      "nameSuggest": "规鉴·Data（代号，待查重后定名）",
+      "wrap": "确定性规则引擎 + 402 双轨 ¥2/次 + SKILL.md 三基因 + 合规三硬线 + 免责声明",
+      "compliance": "仅萃取「品类/公开规范」，不抄开源代码或文案（零侵权）；不存用户文本（零隐私）；依赖全免商用",
+      "gate": "候选≠立项：须「真实需求证据 + 能回答『这能让真钱进账吗』」过闸才封装上线",
+      "sourceRepo": "AceDataCloud/FacilitatorX402"
+    },
+    {
+      "from": "GitHub",
+      "title": "Dgbangba/biq-agent-tools",
+      "url": "https://github.com/Dgbangba/biq-agent-tools",
+      "category": "chain",
+      "evidence": "★0",
+      "gain": 6,
+      "nameSuggest": "规鉴·Chain（代号，待查重后定名）",
+      "wrap": "确定性规则引擎 + 402 双轨 ¥2/次 + SKILL.md 三基因 + 合规三硬线 + 免责声明",
+      "compliance": "仅萃取「品类/公开规范」，不抄开源代码或文案（零侵权）；不存用户文本（零隐私）；依赖全免商用",
+      "gate": "候选≠立项：须「真实需求证据 + 能回答『这能让真钱进账吗』」过闸才封装上线",
+      "sourceRepo": "Dgbangba/biq-agent-tools"
+    },
+    {
+      "from": "GitHub",
+      "title": "AgentProbe/ucp-commerce-validator",
+      "url": "https://github.com/AgentProbe/ucp-commerce-validator",
+      "category": "validate",
+      "evidence": "★0",
+      "gain": 5,
+      "nameSuggest": "规鉴·Validate（代号，待查重后定名）",
+      "wrap": "确定性规则引擎 + 402 双轨 ¥2/次 + SKILL.md 三基因 + 合规三硬线 + 免责声明",
+      "compliance": "仅萃取「品类/公开规范」，不抄开源代码或文案（零侵权）；不存用户文本（零隐私）；依赖全免商用",
+      "gate": "候选≠立项：须「真实需求证据 + 能回答『这能让真钱进账吗』」过闸才封装上线",
+      "sourceRepo": "AgentProbe/ucp-commerce-validator"
+    },
+    {
+      "from": "GitHub",
+      "title": "sakinaroufid/ucp-mcp",
+      "url": "https://github.com/sakinaroufid/ucp-mcp",
+      "category": "schema",
+      "evidence": "★1",
+      "gain": 4.903089986991944,
+      "nameSuggest": "规鉴·Schema（代号，待查重后定名）",
+      "wrap": "确定性规则引擎 + 402 双轨 ¥2/次 + SKILL.md 三基因 + 合规三硬线 + 免责声明",
+      "compliance": "仅萃取「品类/公开规范」，不抄开源代码或文案（零侵权）；不存用户文本（零隐私）；依赖全免商用",
+      "gate": "候选≠立项：须「真实需求证据 + 能回答『这能让真钱进账吗』」过闸才封装上线",
+      "sourceRepo": "sakinaroufid/ucp-mcp"
+    }
+  ],
+  "teardown": null
+}
